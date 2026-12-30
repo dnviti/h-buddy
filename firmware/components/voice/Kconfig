@@ -1,0 +1,17 @@
+menu "Voice"
+
+config VOICE_AFE
+    bool "Remove the echo with ESP-SR and four microphones"
+    depends on IDF_TARGET_ESP32S31 && SPIRAM
+    default y
+
+config VOICE_TEST
+    bool "Test mode"
+    default n
+    help
+        Only for tests on the board. At start it measures the wake word model on a clip contained in the firmware.
+        Without ESP-SR the clip takes the place of the microphones and repeats every 10 seconds. With ESP-SR TCP port 5006
+        is opened, which receives five-channel recordings and returns the cleaned voice: anyone on the network can use it,
+        so never in the home firmware.
+
+endmenu

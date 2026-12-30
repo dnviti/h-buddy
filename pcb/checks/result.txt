@@ -1,0 +1,93 @@
+ok	table 3-1 complete and equal to table 3-2	61 pins, 55 read again
+ok	69 pads as in drawing 11-1	maximum deviation 0.007 mm
+ok	direction of the numbering (figure 3-1)	
+ok	GPIOs equal to components.json and to the firmware	PDM_CLK 47, MIC_A 44, MIC_B 42, BCLK 48, WS 46, AMP_DIN 38, BUTTON 3, LED 1
+ok	GPIO47 (pin 33) → PDM_CLK	net PDM_CLK_ESP, then a series resistor
+ok	GPIO44 (pin 30) → MIC_A	straight from the ribbon cable
+ok	GPIO42 (pin 28) → MIC_B	straight from the ribbon cable
+ok	GPIO48 (pin 56) → BCLK	net BCLK_ESP, then a series resistor
+ok	GPIO46 (pin 32) → WS	net WS_ESP, then a series resistor
+ok	GPIO38 (pin 23) → AMP_DIN	net DIN_ESP, then a series resistor
+ok	GPIO3 (pin 5) → BUTTON	net BUTTON_ESP, then a series resistor
+ok	GPIO1 (pin 9) → LED	net LED_ESP, then a series resistor
+ok	GPIO45, spare for BCLK, on the same net as GPIO48	
+ok	USB Serial/JTAG: GPIO33 = D-, GPIO34 = D+	
+ok	USB socket: A6/B6 = D+, A7/B7 = D-, diodes in between	
+ok	pins 3V3, EN, ground	
+ok	no other pin connected	21 used, 40 free
+ok	GPIO61 pulled up	R7 10k, no capacitor; high = starts from flash; BOOT button to ground
+ok	GPIO60 pulled up	R8 10k, no capacitor; high: with 61 low it enters download mode
+ok	GPIO37 pulled up	R9 10k, no capacitor; high = JTAG over USB
+ok	GPIO36 free	pulled up inside the module (note 2 of the table)
+ok	BOOT and RESET	
+ok	EN delay as specified by Espressif	10k × 1 µF = 10 ms
+ok	service UART can be crossed over	J6: 1 GND, 2 TX, 3 RX, 4 EN, 5 BOOT, 6 3V3
+ok	M1: sound port	(-35.00; 0.00) seen from above, left
+ok	M1: pins (table 9)	1 DATA_A, 2 VDD, 3 clock, 4 SELECT to GND, 5 ground
+ok	M2: sound port	(35.00; 0.00) seen from above, right
+ok	M2: pins (table 9)	1 DATA_A, 2 VDD, 3 clock, 4 SELECT to 3V3_MIC, 5 ground
+ok	M3: sound port	(0.00; -35.00) seen from above, front
+ok	M3: pins (table 9)	1 DATA_B, 2 VDD, 3 clock, 4 SELECT to GND, 5 ground
+ok	M4: sound port	(0.00; 35.00) seen from above, back
+ok	M4: pins (table 9)	1 DATA_B, 2 VDD, 3 clock, 4 SELECT to 3V3_MIC, 5 ground
+ok	data A and B from the microphone to the cable	47 Ω in series
+ok	ribbon cable: same nets on the two boards	1 +5V, 2 +5V, 3 GND, 4 PDM_CLK, 5 GND, 6 MIC_A, 7 GND, 8 MIC_B, 9 BUTTON, 10 LED
+ok	data A and B straight from the cable to the ESP32	nothing else on the two wires, only a test point
+ok	lights idle during boot	R27, 100k to ground
+ok	U5: ground vias under the chip	
+ok	U6: ground vias under the chip	
+ok	U5: channel left	SD_MODE 3.00 V (2.98–3.02), allowed 1.5–5.5
+ok	U5: signals and power	
+ok	U6: channel right	SD_MODE 1.03 V (0.97–1.09), allowed 0.825–1.245
+ok	U6: signals and power	
+ok	speakers: + on OUTP, - on OUTN, correct channels	J4 left, J5 right
+ok	6 dB gain with R25	
+ok	twelve lights in a chain	1 ground, 2 input, 3 5 V, 4 output (OPSCO datasheet)
+ok	level shifter of the lights	from 3.3 to 5 V: input high from 2.0 V, the lights ask for 3.25 V
+ok	microphone regulator	
+ok	button to ground, pulled up on the main board	
+ok	CC1 and CC2: one 5.1k resistor each	
+ok	U3 (TPS2553)	limit 1.61–1.80 A with 15k (datasheet)
+ok	U4 (TLV62569)	
+ok	voltage at 3.3 V	3.33 V (3.21–3.45); the module accepts 3.0–3.6
+ok	TVS the right way round	cathode (1) on the 5 V
+ok	large capacitor the right way round	+ (1) on the 5 V
+ok	capacitance directly on the USB socket ≤ 10 µF	1 µF
+ok	maximum current below the limit of U3	speakers 0.38 + module 0.44 + all lights white 0.43 = 1.27 A out of 1.61
+ok	temperatures at 45 °C in the case	U3 84 °C, U4 86 °C, U5 51 °C
+ok	main: narrowest track of LEFT_P_F	0.60 mm carries 2.2 A, load 0.32
+ok	main: narrowest track of RIGHT_N_F	0.60 mm carries 2.2 A, load 0.32
+ok	control: narrowest track of +5V	0.40 mm carries 1.7 A, load 0.45
+ok	control: narrowest track of 3V3_MIC	0.30 mm carries 1.4 A, load 0.01
+ok	5 V on the inner plane	12 vias to In2, narrowest track 0.25 mm = 1.2 A
+ok	5 V in a single piece of copper from U3 to the converter	U3, C3, C4, U4
+ok	capacitors close to every supply pin	28 pairs, the farthest at 93% of its limit
+ok	ESP32 → amplifiers	output high ≥ 2.58 V, the MAX98357A asks for 1.3 V
+ok	ESP32 → microphone clock	output high ≥ 2.58 V, threshold 0.65 × VDD = 2.19 V; never more than 0.3 V above the microphone supply
+WARNING	microphones → ESP32	Infineon guarantees 0.7 × VDD = 2.3 V, Espressif asks for 0.75 × VDD = 2.5 V: in practice the output gets close to 3.3 V, but it must be measured (README, risks)
+ok	PDM clock edge within 13 ns	47 Ω × 70 pF (4 microphones, 20 cm cable, tracks: estimate) = 7.2 ns
+ok	microphone against Infineon figure 13	port 0.75 mm (0.8 recommended; the capsule has 0.6)
+ok	USB-C against the HRO drawing	order and pitch of the 12 contacts
+ok	MAX98357A, TQFN 3 × 3 pitch 0.5	
+ok	2×5 connector against the XFCN drawing	pitch 2.54, pads 4.0 × 1.1 over 10.5 mm
+ok	antenna entirely outside the board	x from -6.00 to 0.00, y from 11.2 to 29.2; same place as on the CoreBoard
+ok	metal screws at least 15 mm from the antenna	22.6 mm; the plastic peg goes in the hole (3.5; 3.5)
+ok	outline and holes of the CoreBoard	65.0 × 55.0 mm, holes Ø 2.7
+ok	USB-C socket where it was	
+ok	main: nothing around the mounting holes	radius 3.0 mm
+ok	control: nothing around the mounting holes	radius 3.5 mm
+ok	top face flat around the microphones	no via or text within 4.5 mm
+ok	only the button on the other face, in the centre	
+ok	no part on top of another	135 courtyards
+ok	main: no via hole under the paste	407 vias
+ok	control: no via hole under the paste	150 vias
+ok	inner planes without tracks	In1 is solid ground under USB and signals
+ok	differential impedance	88 Ω (90 ± 10%); tracks of 0.50 mm, 0.21 mm above ground
+ok	main: BOM, CPL and board have the same parts	29 lines, 61 parts
+skipped	main: every CPL part lands on its pads, pin by pin	skipped: JLCPCB data cannot be redistributed
+ok	main: complete Gerbers	14 files
+ok	main: holes of 0.30 mm and up	Ø 0.3 × 407, Ø 0.6 × 8, Ø 0.65 × 2, Ø 2.7 × 4
+ok	control: BOM, CPL and board have the same parts	10 lines, 43 parts; by hand: SW1
+skipped	control: every CPL part lands on its pads, pin by pin	skipped: JLCPCB data cannot be redistributed
+ok	control: complete Gerbers	12 files
+ok	control: holes of 0.30 mm and up	Ø 0.3 × 150, Ø 0.75 × 4, Ø 1.2 × 4, Ø 1.8 × 2, Ø 2.2 × 4

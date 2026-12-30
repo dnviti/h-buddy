@@ -1,0 +1,9 @@
+menu "H-Buddy: board"
+    config HB_BOARD
+        string "Folder in firmware/boards"
+        default "hw394"
+    config HB_BLUETOOTH
+        bool "Music to a Bluetooth speaker (A2DP source)"
+        depends on BT_A2DP_ENABLE
+        default n
+endmenu

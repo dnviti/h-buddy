@@ -1,0 +1,130 @@
+{
+  "speaker": {
+    "name": "Dayton Audio DMA45-8",
+    "quantity": 2,
+    "status": "confirmed",
+    "source": "https://www.parts-express.com/pedocs/specs/295-581--dayton-audio-dma45-8-specification-sheet.pdf",
+    "flange": [
+      46.0,
+      46.0
+    ],
+    "flange_thickness": 3.0,
+    "depth_behind_flange": 26.1,
+    "body_diameter": 40.0,
+    "panel_hole": 40.5,
+    "mounting_holes": {
+      "count": 4,
+      "diameter": 3.3,
+      "circle": 50.2,
+      "side_spacing": 35.5,
+      "screw": "M3"
+    },
+    "front_protrusion": {
+      "value": 2.0,
+      "excursion": 2.0,
+      "recommended_clearance": 5.0,
+      "status": "to be measured"
+    },
+    "terminals": {
+      "widths": [
+        5.2,
+        2.8
+      ],
+      "position": "on the side of the body, facing backwards"
+    },
+    "other_dimension": "one seller gives a total depth of 25.91: https://www.soundimports.eu/en/dayton-audio-dma45-8.html",
+    "closed_volume_litres": {
+      "minimum": 0.05,
+      "recommended": 0.1,
+      "max_useful": 0.15
+    }
+  },
+  "amplifier": {
+    "name": "MAX98357A module",
+    "quantity": 2,
+    "status": "to be measured",
+    "source": "https://www.adafruit.com/product/3006 (19.4 × 17.8 × 3.0; the Otronic module has the same shape in the photo)",
+    "width": 17.8,
+    "length": 19.4,
+    "thickness": 3.0,
+    "mounting": "soldered to the perfboard with 7 pins",
+    "height_with_terminal": 10.5
+  },
+  "control_board": {
+    "name": "half a PY-3cmx7cm with button and light",
+    "quantity": 1,
+    "width": 35.0,
+    "height": 30.0,
+    "thickness": 1.6,
+    "status": "confirmed",
+    "source": "../termostato-sensore/cad/sensore_mezza_millefori_usb/wiring/mechanics.json",
+    "origin": "bottom left corner, component side",
+    "corner_holes": {
+      "diameter": 2.0,
+      "centers": [
+        [
+          2.2,
+          2.2
+        ],
+        [
+          2.2,
+          27.8
+        ]
+      ]
+    },
+    "button": {
+      "center": [
+        19.76,
+        16.27
+      ],
+      "body": [
+        12.0,
+        12.0
+      ],
+      "height_with_stem": 7.3,
+      "travel": 0.3,
+      "cap": "to be measured",
+      "source": "https://www.otronic.it/it/pulsante-momentaneo-impulso-12x12x7-bianco"
+    },
+    "light": {
+      "center": [
+        7.06,
+        16.27
+      ],
+      "diameter": 10.0,
+      "height": 3.0,
+      "source": "https://www.otronic.it/it/led-con-chip-ws2812b-su-mini-pcb"
+    },
+    "underside_clearance": 3.0
+  },
+  "acoustics": {
+    "speaker_chambers": "two closed, separate, airtight chambers, one per speaker",
+    "speaker_gasket": "2 mm adhesive foam ring between flange and wall",
+    "min_grille_opening_percent": 40,
+    "left_right_microphone_distance": {
+      "value": 60,
+      "minimum": 40,
+      "maximum": 65
+    },
+    "speaker_microphone_distance": {
+      "ideal": 100,
+      "min_acceptable_estimate": 60
+    },
+    "microphone_hole": {
+      "diameter": 2.0,
+      "wall": 1.0,
+      "max_wall": 2.0,
+      "rule": "depth less than 2 times the diameter, hole over 1 mm"
+    },
+    "microphone_gasket": {
+      "material": "foam or silicone",
+      "thickness": 2.0,
+      "hole": 3.0,
+      "compression_percent_estimate": 30
+    },
+    "sources": [
+      "https://docs.espressif.com/projects/esp-sr/en/latest/audio_front_end/Espressif_Microphone_Design_Guidelines.html",
+      "https://developer.tuya.com/en/docs/iot/Acoustic-structure-design?id=Kb97hhu11c9k2"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+dependencies:
+  idf: ">=6.1.1"
+  espressif/esp-tflite-micro: "1.4.4"
+  espressif/esp-nn: "1.6.0"
+  esphome/esp-micro-speech-features: "1.2.3"
+  # Removes the echo and uses four microphones. Espressif licence: only on Espressif products (models/PROVENANCE.md).
+  espressif/esp-sr:
+    version: "3.0.0"
+    rules:
+      - if: "target in [esp32s31]"

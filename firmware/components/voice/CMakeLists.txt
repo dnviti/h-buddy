@@ -1,0 +1,28 @@
+set(sources "src/sound_features.cpp" "src/wake_word.cpp" "src/wake_words.cpp" "src/delay.cpp" "src/chain.cpp" "src/sounds.cpp"
+    "src/player.cpp" "src/resample.cpp" "src/music.cpp" "src/mixer.cpp" "src/aligner.cpp" "src/echo_test.cpp" "src/dialogue.cpp" "src/realtime.cpp"
+    "src/esp_models.cpp" "src/esp_voice.cpp" "src/esp_voice_tasks.cpp" "src/esp_voice_resources.cpp" "src/esp_api.cpp")
+if(CONFIG_VOICE_AFE)
+    list(APPEND sources "src/esp_audio_pdm.cpp" "src/esp_afe.cpp" "src/esp_input_afe.cpp")
+else()
+    list(APPEND sources "src/esp_audio_two_buses.cpp" "src/esp_input_simple.cpp")
+endif()
+if(CONFIG_VOICE_TEST)
+    list(APPEND sources "src/esp_test.cpp")
+    if(CONFIG_VOICE_AFE)
+        list(APPEND sources "src/esp_comparison.cpp")
+    endif()
+endif()
+set(requirements esp-tflite-micro esp-micro-speech-features esp_driver_i2s esp_driver_gpio esp_timer lwip)
+if(CONFIG_VOICE_AFE)
+    list(APPEND requirements esp-sr)
+endif()
+idf_component_register(SRCS ${sources} PRIV_INCLUDE_DIRS "src" REQUIRES common PRIV_REQUIRES ${requirements})
+# TensorFlow Lite reads the models straight from flash and wants them aligned to 16 bytes.
+foreach(model okay_nabu hey_jarvis human_voice)
+    target_add_binary_data(${COMPONENT_LIB} "models/${model}.tflite" BINARY ALIGN 16)
+endforeach()
+if(CONFIG_VOICE_TEST)
+    target_add_binary_data(${COMPONENT_LIB} "sample/okay_nabu.pcm" BINARY ALIGN 4)
+endif()
+# Computations on every sample: here speed counts, not size.
+target_compile_options(${COMPONENT_LIB} PRIVATE -Wall -Wextra -O2)

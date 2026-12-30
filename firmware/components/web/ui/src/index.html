@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#dfe2e4">
+<title>H-Buddy</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 20C3 10 9 6 16 6s13 4 13 14z' fill='%23aeb6be'/%3E%3Cpath d='M3 20h26c0 5-7 7-13 7S3 25 3 20z' fill='%23566069'/%3E%3Cellipse cx='16' cy='10.500' rx='8' ry='3.500' fill='%23f4f4f2'/%3E%3Cellipse cx='16' cy='10.500' rx='3' ry='1.300' fill='none' stroke='%235aa9e0'/%3E%3C/svg%3E">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div id="app"><p class="loading">One moment…</p></div>
+<div id="toasts" role="status" aria-live="polite"></div>
+<template id="pebble">
+<svg viewBox="195 85 1110 925" role="img" focusable="false">
+<defs>
+<pattern id="weave" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" class="s-cloth"/><g class="s-stitch"><ellipse cx="3.500" cy="3.500" rx="2.700" ry="2.200"/><ellipse cx="10.500" cy="10.500" rx="2.700" ry="2.200"/></g></pattern>
+<linearGradient id="sides"><stop offset="0" stop-color="#1c252e" stop-opacity=".22"/><stop offset=".22" stop-color="#1c252e" stop-opacity=".04"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset=".8" stop-color="#1c252e" stop-opacity=".05"/><stop offset="1" stop-color="#1c252e" stop-opacity=".26"/></linearGradient>
+<linearGradient id="shade" x2="0" y2="1"><stop offset=".45" stop-color="#1c252e" stop-opacity="0"/><stop offset="1" stop-color="#1c252e" stop-opacity=".16"/></linearGradient>
+<linearGradient id="underside" x2="0" y2="1"><stop offset="0" stop-color="#6d7780"/><stop offset=".55" stop-color="#525c66"/><stop offset="1" stop-color="#343c44"/></linearGradient>
+<radialGradient id="shadow"><stop offset=".45" stop-color="#10161c" stop-opacity=".5"/><stop offset="1" stop-color="#10161c" stop-opacity="0"/></radialGradient>
+<radialGradient id="halo"><stop offset=".25" class="s-glow" stop-opacity=".7"/><stop offset="1" class="s-glow" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse class="s-shadow" cx="750" cy="865" rx="520" ry="125" fill="url(#shadow)"/>
+<path d="M289 630C286 700 312 762 370 815 460 895 600 938 750 938s290-43 380-123c58-53 84-115 81-185z" fill="url(#underside)"/>
+<path class="s-slot" d="M289 634C300 738 500 826 750 826s450-88 461-192l1-24H288z"/>
+<g id="body"><path id="fabric" d="M288 610C284 480 370 330 478 245 545 190 650 165 750 165s205 25 272 80c108 85 194 235 190 365C1206 725 1000 812 750 812S294 725 288 610z" fill="url(#weave)"/></g>
+<path d="M288 610C284 480 370 330 478 245 545 190 650 165 750 165s205 25 272 80c108 85 194 235 190 365C1206 725 1000 812 750 812S294 725 288 610z" fill="url(#sides)"/>
+<path d="M288 610C284 480 370 330 478 245 545 190 650 165 750 165s205 25 272 80c108 85 194 235 190 365C1206 725 1000 812 750 812S294 725 288 610z" fill="url(#shade)"/>
+<path class="s-seam" d="M914 398C960 500 986 640 984 786"/>
+<ellipse class="s-slot" cx="750" cy="296" rx="286" ry="113"/>
+<ellipse class="s-lid" cx="750" cy="293" rx="281" ry="110"/>
+<g class="s-mics"></g>
+<g class="s-light"><ellipse class="s-halo" cx="750" cy="285" rx="235" ry="94" fill="url(#halo)"/><circle class="s-ring" r="82" transform="translate(750 285) scale(1 .4)"/></g>
+<circle class="s-groove" r="82" transform="translate(750 285) scale(1 .4)"/>
+<g class="s-waves" transform="translate(750 293) scale(1 .4)"><g class="s-turn"><path d="M-155 291A330 330 0 0 0 155 291"/><path d="M-183 344A390 390 0 0 0 183 344"/><path d="M-211 397A450 450 0 0 0 211 397"/></g></g>
+</svg>
+</template>
+<script>/*SCRIPT*/</script>
+</body>
+</html>

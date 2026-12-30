@@ -1,11 +1,11 @@
 set(bluetooth "")
-if(CONFIG_ALTO_BLUETOOTH)
+if(CONFIG_HB_BLUETOOTH)
     set(bluetooth "api_bluetooth.cpp")
 endif()
 idf_component_register(
-    SRCS ${bluetooth} "server.cpp" "risposte.cpp" "sessioni.cpp" "api_accesso.cpp" "api_config.cpp" "api_stato.cpp" "api_comandi.cpp" "api_aggiorna.cpp" "vivo.cpp"
+    SRCS ${bluetooth} "server.cpp" "responses.cpp" "sessions.cpp" "api_access.cpp" "api_config.cpp" "api_status.cpp" "api_commands.cpp" "api_update.cpp" "live.cpp"
     INCLUDE_DIRS "include"
-    REQUIRES comune sistema assistente bluetooth arduinojson
+    REQUIRES common system assistant bluetooth arduinojson
     PRIV_REQUIRES esp_http_server esp_timer lwip
-    EMBED_FILES "interfaccia/generati/pagina.html.gz")
+    EMBED_FILES "ui/generated/page.html.gz")
 target_compile_options(${COMPONENT_LIB} PRIVATE -Wall -Wextra)

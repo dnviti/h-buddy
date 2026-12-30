@@ -2,15 +2,16 @@
 
 **An open-source smart speaker you can build yourself: round, covered in fabric, with four microphones.**
 
-[Italiano](README.it.md) · [Build manual (Italian, PDF)](documenti/Manuale-H-Buddy.pdf) · [Licences](LICENSE.md) · [Changelog](CHANGELOG.md)
+[Build manual (PDF)](docs/H-Buddy-Manual.pdf) · [Licences](LICENSE.md) · [Changelog](CHANGELOG.md)
 
-![Computer drawing of H-Buddy, closed](scatola/immagini/chiuso.png)
+![Computer drawing of H-Buddy, closed](case/images/closed.png)
 
 *Computer drawing, not a photo.*
 
 > [!WARNING]
 > **Design preview. No H-Buddy has been built yet.**
 > Pictures, sizes and checks come from the computer. Do not order the boards or print the whole case expecting a working speaker.
+> Heat, air tightness and strength are estimates. It is not a certified product.
 
 ## What it is meant to be
 
@@ -21,30 +22,28 @@
 - **Own firmware:** C++ on ESP-IDF, with a web page for the settings, MQTT and updates from the browser.
 - **Case:** 168 × 92 mm, 3D printed, with stretched fabric and no glue in sight. Powered by USB-C, no battery.
 
-![Exploded view, computer drawing](scatola/immagini/esploso.png)
+![Exploded view, computer drawing](case/images/exploded.png)
 
 ## Where it stands
 
 | Part | State |
 |---|---|
-| Case | Designed and checked in 3D. **Four weak points still open**, see [the case](scatola/README.md) |
+| Case | Designed and checked in 3D. **Four weak points still open**, see [the case](case/README.md) |
 | Two circuit boards | Designed, production files ready. Never made |
 | Firmware | Compiles for the final board. An early version ran on a plain ESP32: Wi-Fi and web page only |
 | Voice and music | Written, never tried on the real chip |
-| Home Assistant | The [protocol](documenti/protocollo.md) is public. **The integration that speaks it is not published yet**, so today nobody else can use the voice part |
+| Home Assistant | The [protocol](docs/protocol.md) is public. **The integration that speaks it is not published yet**, so today nobody else can use the voice part |
 
 If you need a voice assistant for Home Assistant that works today, look at [Voice Preview Edition](https://www.home-assistant.io/voice-pe/) or [Satellite1](https://futureproofhomes.net/products/satellite1-smart-speaker).
 
 ## What is in here
 
-The documents are in Italian.
-
 | Folder | Content |
 |---|---|
-| [`documenti/`](documenti/) | Build manual, protocol, notes on privacy and wake words |
-| [`scatola/`](scatola/README.md) | The case: STEP, STL, [print plates](scatola/stampa/h-buddy_piatti.3mf), fabric patterns. [`progetto.md`](scatola/progetto.md) is the reference |
+| [`docs/`](docs/) | Build manual, protocol, notes on privacy and wake words |
+| [`case/`](case/README.md) | The case: STEP, STL, [print plates](case/print/h-buddy_plates.3mf), fabric patterns. [`design.md`](case/design.md) is the reference |
 | [`pcb/`](pcb/README.md) | The two boards: KiCad projects, Gerbers and assembly files for JLCPCB and PCBWay |
-| [`prototipo/`](prototipo/README.md) | The same circuit on a breadboard, to try before paying for the boards |
+| [`prototype/`](prototype/README.md) | The same circuit on a breadboard, to try before paying for the boards |
 | [`firmware/`](firmware/README.md) | The program, its web page and its tests |
 
 **Cost:** about **€370 for the first one**, or about €216 each if you make five. Some shipping, and VAT and customs on the boards, are not included. Prices read on 30 December 2026.

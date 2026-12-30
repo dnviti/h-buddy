@@ -1,6 +1,6 @@
-# copie vecchie del progetto, solo sul computer dell'autore
-archivio/
-# generati
+# old copies of the project, only on the author's computer
+archive/
+# generated
 __pycache__/
 *.pyc
 firmware/build/

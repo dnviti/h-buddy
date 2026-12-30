@@ -1,9 +1,9 @@
-set(sorgenti "")
-if(CONFIG_ALTO_BLUETOOTH)
-    set(sorgenti "bluetooth.cpp" "ricampiona.cpp")
+set(sources "")
+if(CONFIG_HB_BLUETOOTH)
+    set(sources "bluetooth.cpp" "resample.cpp")
 endif()
-idf_component_register(SRCS ${sorgenti} INCLUDE_DIRS "include" REQUIRES comune PRIV_REQUIRES bt sistema esp_timer nvs_flash)
-if(sorgenti)
-    # La configurazione predefinita del Bluetooth di ESP-IDF lascia campi vuoti: in C++ sarebbe un avviso per ognuno.
+idf_component_register(SRCS ${sources} INCLUDE_DIRS "include" REQUIRES common PRIV_REQUIRES bt system esp_timer nvs_flash)
+if(sources)
+    # The default Bluetooth configuration of ESP-IDF leaves empty fields: in C++ it would be one warning for each.
     target_compile_options(${COMPONENT_LIB} PRIVATE -Wall -Wextra -Wno-missing-field-initializers)
 endif()

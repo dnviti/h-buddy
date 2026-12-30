@@ -1,0 +1,100 @@
+{
+ "fabric": {
+  "thickness": 0.569,
+  "crest_rim": 69.781,
+  "rim_bite": 8.204,
+  "crest_end": 21.147,
+  "min_stretch": 1.299,
+  "stretch": 1.35,
+  "rim_radius": 91.831,
+  "crest_radius": 40.141,
+  "cut_radius": 112.908,
+  "hole_radius": 24.477,
+  "rim_hoop": 0.912,
+  "natural_hoop": 0.861,
+  "hole_hoop": 2.28,
+  "slit_end": [
+   49.899,
+   80.913
+  ],
+  "max_hoop": 1.536
+ },
+ "mic_circle": 38,
+ "grille_strip": 165.7,
+ "foams": {
+  "Mic gasket": {
+   "thickness": 2.0,
+   "quantity": 4,
+   "mounted": 1.4,
+   "footprint": [
+    6.4,
+    6.4
+   ],
+   "holes": [
+    2.49
+   ]
+  },
+  "Support foam": {
+   "thickness": 2.0,
+   "quantity": 2,
+   "mounted": 1.5,
+   "footprint": [
+    9.0,
+    9.0
+   ],
+   "holes": []
+  },
+  "Foam washer": {
+   "thickness": 1.5,
+   "quantity": 4,
+   "mounted": 1.0,
+   "footprint": [
+    8.0,
+    8.0
+   ],
+   "holes": [
+    5.19
+   ]
+  },
+  "Speaker gasket": {
+   "thickness": 2.0,
+   "quantity": 2,
+   "mounted": 1.4,
+   "footprint": [
+    46.0,
+    46.0
+   ],
+   "holes": [
+    40.49,
+    3.29,
+    3.29,
+    3.29,
+    3.29
+   ]
+  },
+  "Duct gasket": {
+   "thickness": 3.0,
+   "quantity": 2,
+   "mounted": 1.7,
+   "footprint": [
+    46.0,
+    46.0
+   ],
+   "holes": [
+    46.38
+   ]
+  },
+  "Grille gasket": {
+   "thickness": 3.0,
+   "quantity": 2,
+   "mounted": 1.57,
+   "footprint": [
+    67.0,
+    36.0
+   ],
+   "holes": [
+    46.52
+   ]
+  }
+ }
+}

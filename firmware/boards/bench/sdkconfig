@@ -1,0 +1,2 @@
+# Added to any board with "./hb … bench": serial test commands. It is not the firmware for the home.
+CONFIG_HB_TESTS=y

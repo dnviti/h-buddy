@@ -1,0 +1,4 @@
+# Added to boards/s31/sdkconfig: only what is written here changes.
+CONFIG_HB_BOARD="s31_smd"
+# No USB converter: log and flashing go through the USB of the chip (GPIO33/34, /dev/ttyACM0).
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y

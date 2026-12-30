@@ -1,9 +1,0 @@
-menu "H-Buddy: scheda"
-    config ALTO_SCHEDA
-        string "Cartella in firmware/schede"
-        default "hw394"
-    config ALTO_BLUETOOTH
-        bool "Musica verso una cassa Bluetooth (A2DP sorgente)"
-        depends on BT_A2DP_ENABLE
-        default n
-endmenu

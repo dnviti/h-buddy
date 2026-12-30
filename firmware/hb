@@ -1,0 +1,51 @@
+#!/usr/bin/env bash
+# Builds and flashes the firmware. Usage:
+#   ./hb prepare                              downloads ESP-IDF (about 6 GB, only once)
+#   ./hb build <board> [bench] [voice|lite]   board = hw394 | s31 | s31_smd
+#   ./hb flash <board> [bench] [voice|lite]   builds and writes over the cable, without erasing the settings
+#   ./hb test                                 logic tests on the PC
+# "bench" adds the serial test commands. On hw394 voice is lite (no microphones or speakers): "voice" puts in the real one, "lite" removes it elsewhere.
+# Variables: PORT (/dev/ttyUSB0; s31_smd: /dev/ttyACM0), HB_BASE (ESP-IDF folder), HB_BUILD (build folder).
+set -euo pipefail
+cd "$(dirname "$0")"
+VERSION=v6.1.1
+BASE=${HB_BASE:-$HOME/.local/share/h-buddy}
+export IDF_TOOLS_PATH=$BASE/tools
+action=${1:-}
+
+if [[ $action == prepare ]]; then
+    mkdir -p "$BASE"
+    [[ -d $BASE/esp-idf ]] || git clone --depth 1 --recurse-submodules --shallow-submodules -b $VERSION https://github.com/espressif/esp-idf.git "$BASE/esp-idf"
+    "$BASE/esp-idf/install.sh" esp32,esp32s31
+    exec python3 "$BASE/esp-idf/tools/idf_tools.py" install cmake ninja
+fi
+if [[ $action == test ]]; then exec test/run.sh; fi
+
+board=${2:-}
+[[ $action =~ ^(build|flash)$ && -d boards/$board && $board != bench ]] || { sed -n '2,8p' "$0"; exit 2; }
+shift 2
+bench=0 voice=full
+[[ $board == hw394 ]] && voice=lite
+for x in "$@"; do
+    case $x in
+    bench) bench=1 ;;
+    voice) voice=full ;;
+    lite) voice=lite ;;
+    *) echo "unknown option: $x" >&2; exit 2 ;;
+    esac
+done
+port=/dev/ttyUSB0
+case $board in hw394) chip=esp32 ;; s31) chip=esp32s31 ;; s31_smd) chip=esp32s31 port=/dev/ttyACM0 ;; esac
+
+name=$board-$voice$([[ $bench == 1 ]] && echo -bench || true)
+build=${HB_BUILD:-$PWD/build}/$name
+# shellcheck disable=SC1091
+source "$BASE/esp-idf/export.sh" >/dev/null 2>&1
+# managed_components is a single one for all boards and ESP-IDF redoes it at every change: one build at a time.
+mkdir -p build
+exec 9>build/.lock
+flock 9
+[[ $chip != esp32s31 ]] || python3 test/consistency.py # pins and microphones must match components.json
+commands=(build)
+[[ $action == flash ]] && commands=(-p "${PORT:-$port}" -b 460800 flash)
+exec idf.py -B "$build" -DSDKCONFIG="$build/sdkconfig" -DIDF_TARGET=$chip -DBOARD="$board" -DBENCH=$bench -DVOICE=$voice "${commands[@]}"

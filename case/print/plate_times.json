@@ -1,0 +1,269 @@
+{
+ "program": "ElegooSlicer 1.5.3.5",
+ "plates": [
+  {
+   "number": 1,
+   "name": "Tests (print this first)",
+   "minutes": 150,
+   "grams": 67.37,
+   "warnings": [
+    "It seems object test_base has floating cantilever. Please re-orient the object or enable support generation."
+   ],
+   "parts": {
+    "test_seal_a": 1,
+    "test_seal_b": 1,
+    "test_joint_tongue": 1,
+    "test_joint_groove": 1,
+    "test_bottom": 1,
+    "test_lower_ring": 1,
+    "test_dome": 1,
+    "test_base": 1,
+    "test_mic": 1,
+    "test_upper_ring": 1,
+    "mic_cap_x1": 1,
+    "test_disc": 1
+   }
+  },
+  {
+   "number": 2,
+   "name": "Dome and mic caps",
+   "minutes": 209,
+   "grams": 109.38,
+   "warnings": [],
+   "parts": {
+    "dome": 1,
+    "mic_cap": 4
+   }
+  },
+  {
+   "number": 3,
+   "name": "Dark 1 of 3 (base)",
+   "minutes": 103,
+   "grams": 52.86,
+   "warnings": [
+    "It seems object base has floating cantilever. Please re-orient the object or enable support generation."
+   ],
+   "parts": {
+    "base": 1
+   }
+  },
+  {
+   "number": 4,
+   "name": "Dark 2 of 3 (lower ring)",
+   "minutes": 63,
+   "grams": 25.25,
+   "warnings": [],
+   "parts": {
+    "lower_ring": 1
+   }
+  },
+  {
+   "number": 5,
+   "name": "Dark 3 of 3 (bottom, upper ring)",
+   "minutes": 173,
+   "grams": 76.69,
+   "warnings": [],
+   "parts": {
+    "bottom": 1,
+    "upper_ring": 1
+   }
+  },
+  {
+   "number": 6,
+   "name": "White parts",
+   "minutes": 52,
+   "grams": 28.02,
+   "warnings": [],
+   "parts": {
+    "top_disc": 1,
+    "button": 1
+   }
+  },
+  {
+   "number": 7,
+   "name": "Light ring",
+   "minutes": 9,
+   "grams": 2.98,
+   "warnings": [],
+   "parts": {
+    "light_ring": 1
+   }
+  },
+  {
+   "number": 8,
+   "name": "Inner parts",
+   "minutes": 317,
+   "grams": 148.54,
+   "warnings": [],
+   "parts": {
+    "chamber_front_left": 1,
+    "chamber_front_right": 1,
+    "duct": 2,
+    "chamber_rear_left": 1,
+    "chamber_rear_right": 1
+   }
+  }
+ ],
+ "parts": {
+  "dome": {
+   "minutes": 198,
+   "grams": 105.61,
+   "grams_supports_and_brim": 0.3,
+   "warnings": []
+  },
+  "mic_cap": {
+   "minutes": 9,
+   "grams": 1.48,
+   "grams_supports_and_brim": 0.1,
+   "warnings": []
+  },
+  "upper_ring": {
+   "minutes": 55,
+   "grams": 22.49,
+   "grams_supports_and_brim": 0.0,
+   "warnings": []
+  },
+  "lower_ring": {
+   "minutes": 63,
+   "grams": 25.25,
+   "grams_supports_and_brim": 0.0,
+   "warnings": []
+  },
+  "base": {
+   "minutes": 103,
+   "grams": 52.86,
+   "grams_supports_and_brim": 0.0,
+   "warnings": [
+    "It seems object base has floating cantilever. Please re-orient the object or enable support generation."
+   ]
+  },
+  "bottom": {
+   "minutes": 121,
+   "grams": 54.75,
+   "grams_supports_and_brim": 0.0,
+   "warnings": []
+  },
+  "top_disc": {
+   "minutes": 48,
+   "grams": 26.09,
+   "grams_supports_and_brim": 0.0,
+   "warnings": []
+  },
+  "button": {
+   "minutes": 8,
+   "grams": 2.47,
+   "grams_supports_and_brim": 0.0,
+   "warnings": []
+  },
+  "light_ring": {
+   "minutes": 9,
+   "grams": 2.98,
+   "grams_supports_and_brim": 0.0,
+   "warnings": []
+  },
+  "chamber_front_left": {
+   "minutes": 59,
+   "grams": 25.69,
+   "grams_supports_and_brim": 4.4,
+   "warnings": []
+  },
+  "chamber_front_right": {
+   "minutes": 60,
+   "grams": 25.68,
+   "grams_supports_and_brim": 4.4,
+   "warnings": []
+  },
+  "chamber_rear_left": {
+   "minutes": 114,
+   "grams": 43.86,
+   "grams_supports_and_brim": 0.0,
+   "warnings": []
+  },
+  "chamber_rear_right": {
+   "minutes": 114,
+   "grams": 43.86,
+   "grams_supports_and_brim": 0.0,
+   "warnings": []
+  },
+  "duct": {
+   "minutes": 23,
+   "grams": 6.1,
+   "grams_supports_and_brim": 1.5,
+   "warnings": []
+  },
+  "test_dome": {
+   "minutes": 19,
+   "grams": 4.47,
+   "grams_supports_and_brim": 0.0,
+   "warnings": []
+  },
+  "test_lower_ring": {
+   "minutes": 15,
+   "grams": 4.46,
+   "grams_supports_and_brim": 0.0,
+   "warnings": []
+  },
+  "test_base": {
+   "minutes": 35,
+   "grams": 5.51,
+   "grams_supports_and_brim": 0.0,
+   "warnings": [
+    "It seems object test_base has floating cantilever. Please re-orient the object or enable support generation."
+   ]
+  },
+  "test_bottom": {
+   "minutes": 31,
+   "grams": 7.41,
+   "grams_supports_and_brim": 0.0,
+   "warnings": []
+  },
+  "test_upper_ring": {
+   "minutes": 11,
+   "grams": 2.68,
+   "grams_supports_and_brim": 0.0,
+   "warnings": []
+  },
+  "test_disc": {
+   "minutes": 13,
+   "grams": 1.89,
+   "grams_supports_and_brim": 0.0,
+   "warnings": []
+  },
+  "test_mic": {
+   "minutes": 11,
+   "grams": 3.15,
+   "grams_supports_and_brim": 0.0,
+   "warnings": []
+  },
+  "test_joint_tongue": {
+   "minutes": 20,
+   "grams": 10.27,
+   "grams_supports_and_brim": 0.0,
+   "warnings": []
+  },
+  "test_joint_groove": {
+   "minutes": 20,
+   "grams": 10.16,
+   "grams_supports_and_brim": 0.0,
+   "warnings": []
+  },
+  "test_seal_a": {
+   "minutes": 28,
+   "grams": 12.67,
+   "grams_supports_and_brim": 0.0,
+   "warnings": []
+  },
+  "test_seal_b": {
+   "minutes": 17,
+   "grams": 9.12,
+   "grams_supports_and_brim": 0.0,
+   "warnings": []
+  },
+  "mic_cap_x1": {
+   "minutes": 9,
+   "grams": 1.48,
+   "grams_supports_and_brim": 0.1,
+   "warnings": []
+  }
+ }
+}

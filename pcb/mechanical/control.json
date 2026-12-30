@@ -1,0 +1,581 @@
+{
+ "board": "control",
+ "thickness": 1.6,
+ "note": "Control board: Ø 79 mm disc, 2 layers. Four microphones, twelve lights, button, cable to the main board.",
+ "diameter": 79.0,
+ "holes": {
+  "diameter": 2.2,
+  "radius": 33.0,
+  "degrees": [
+   45,
+   135,
+   225,
+   315
+  ]
+ },
+ "sound_hole_diameter": 0.75,
+ "microphones_seen_from_above": {
+  "M1": [
+   -35.0,
+   0.0
+  ],
+  "M2": [
+   35.0,
+   0.0
+  ],
+  "M3": [
+   0.0,
+   -35.0
+  ],
+  "M4": [
+   0.0,
+   35.0
+  ]
+ },
+ "leds": {
+  "radius": 14.2,
+  "count": 12,
+  "window": [
+   3.4,
+   3.0
+  ]
+ },
+ "button": {
+  "center": [
+   0,
+   0
+  ],
+  "height_above_board": 4.3
+ },
+ "orientation": "x in this file = x seen from the component side (bottom): its sign changes for someone looking from above",
+ "components": [
+  {
+   "reference": "MK1",
+   "part": "IM73D122V01XTMA1",
+   "face": "components",
+   "height": 1.2,
+   "bounds": [
+    32.27,
+    -1.55,
+    36.37,
+    1.55
+   ]
+  },
+  {
+   "reference": "MK2",
+   "part": "IM73D122V01XTMA1",
+   "face": "components",
+   "height": 1.2,
+   "bounds": [
+    -36.37,
+    -1.55,
+    -32.27,
+    1.55
+   ]
+  },
+  {
+   "reference": "MK3",
+   "part": "IM73D122V01XTMA1",
+   "face": "components",
+   "height": 1.2,
+   "bounds": [
+    -1.55,
+    -36.37,
+    1.55,
+    -32.27
+   ]
+  },
+  {
+   "reference": "MK4",
+   "part": "IM73D122V01XTMA1",
+   "face": "components",
+   "height": 1.2,
+   "bounds": [
+    -1.55,
+    32.27,
+    1.55,
+    36.37
+   ]
+  },
+  {
+   "reference": "C1",
+   "part": "CL10A105KB8NNNC",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    32.17,
+    2.55,
+    33.87,
+    3.45
+   ]
+  },
+  {
+   "reference": "C2",
+   "part": "CL10A105KB8NNNC",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    -33.87,
+    -3.45,
+    -32.17,
+    -2.55
+   ]
+  },
+  {
+   "reference": "C3",
+   "part": "CL10A105KB8NNNC",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    2.55,
+    -33.87,
+    3.45,
+    -32.17
+   ]
+  },
+  {
+   "reference": "C4",
+   "part": "CL10A105KB8NNNC",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    -3.45,
+    32.17,
+    -2.55,
+    33.87
+   ]
+  },
+  {
+   "reference": "LED1",
+   "part": "SK6812MINI-E",
+   "face": "components",
+   "height": 1.0,
+   "bounds": [
+    -1.45,
+    12.55,
+    1.45,
+    15.85
+   ]
+  },
+  {
+   "reference": "LED2",
+   "part": "SK6812MINI-E",
+   "face": "components",
+   "height": 1.0,
+   "bounds": [
+    -9.16,
+    10.16,
+    -5.04,
+    14.43
+   ]
+  },
+  {
+   "reference": "LED3",
+   "part": "SK6812MINI-E",
+   "face": "components",
+   "height": 1.0,
+   "bounds": [
+    -14.43,
+    5.04,
+    -10.16,
+    9.16
+   ]
+  },
+  {
+   "reference": "LED4",
+   "part": "SK6812MINI-E",
+   "face": "components",
+   "height": 1.0,
+   "bounds": [
+    -15.85,
+    -1.45,
+    -12.55,
+    1.45
+   ]
+  },
+  {
+   "reference": "LED5",
+   "part": "SK6812MINI-E",
+   "face": "components",
+   "height": 1.0,
+   "bounds": [
+    -14.43,
+    -9.16,
+    -10.16,
+    -5.04
+   ]
+  },
+  {
+   "reference": "LED6",
+   "part": "SK6812MINI-E",
+   "face": "components",
+   "height": 1.0,
+   "bounds": [
+    -9.16,
+    -14.43,
+    -5.04,
+    -10.16
+   ]
+  },
+  {
+   "reference": "LED7",
+   "part": "SK6812MINI-E",
+   "face": "components",
+   "height": 1.0,
+   "bounds": [
+    -1.45,
+    -15.85,
+    1.45,
+    -12.55
+   ]
+  },
+  {
+   "reference": "LED8",
+   "part": "SK6812MINI-E",
+   "face": "components",
+   "height": 1.0,
+   "bounds": [
+    5.04,
+    -14.43,
+    9.16,
+    -10.16
+   ]
+  },
+  {
+   "reference": "LED9",
+   "part": "SK6812MINI-E",
+   "face": "components",
+   "height": 1.0,
+   "bounds": [
+    10.16,
+    -9.16,
+    14.43,
+    -5.04
+   ]
+  },
+  {
+   "reference": "LED10",
+   "part": "SK6812MINI-E",
+   "face": "components",
+   "height": 1.0,
+   "bounds": [
+    12.55,
+    -1.45,
+    15.85,
+    1.45
+   ]
+  },
+  {
+   "reference": "LED11",
+   "part": "SK6812MINI-E",
+   "face": "components",
+   "height": 1.0,
+   "bounds": [
+    10.16,
+    5.04,
+    14.43,
+    9.16
+   ]
+  },
+  {
+   "reference": "LED12",
+   "part": "SK6812MINI-E",
+   "face": "components",
+   "height": 1.0,
+   "bounds": [
+    5.04,
+    10.16,
+    9.16,
+    14.43
+   ]
+  },
+  {
+   "reference": "C11",
+   "part": "CC0603KRX7R9BB104",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    -4.5,
+    13.47,
+    -3.21,
+    15.32
+   ]
+  },
+  {
+   "reference": "C12",
+   "part": "CC0603KRX7R9BB104",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    -11.43,
+    9.64,
+    -9.64,
+    11.43
+   ]
+  },
+  {
+   "reference": "C13",
+   "part": "CC0603KRX7R9BB104",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    -15.32,
+    3.21,
+    -13.47,
+    4.5
+   ]
+  },
+  {
+   "reference": "C14",
+   "part": "CC0603KRX7R9BB104",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    -15.32,
+    -4.5,
+    -13.47,
+    -3.21
+   ]
+  },
+  {
+   "reference": "C15",
+   "part": "CC0603KRX7R9BB104",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    -11.43,
+    -11.43,
+    -9.64,
+    -9.64
+   ]
+  },
+  {
+   "reference": "C16",
+   "part": "CC0603KRX7R9BB104",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    -4.5,
+    -15.32,
+    -3.21,
+    -13.47
+   ]
+  },
+  {
+   "reference": "C17",
+   "part": "CC0603KRX7R9BB104",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    3.21,
+    -15.32,
+    4.5,
+    -13.47
+   ]
+  },
+  {
+   "reference": "C18",
+   "part": "CC0603KRX7R9BB104",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    9.64,
+    -11.43,
+    11.43,
+    -9.64
+   ]
+  },
+  {
+   "reference": "C19",
+   "part": "CC0603KRX7R9BB104",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    13.47,
+    -4.5,
+    15.32,
+    -3.21
+   ]
+  },
+  {
+   "reference": "C20",
+   "part": "CC0603KRX7R9BB104",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    13.47,
+    3.21,
+    15.32,
+    4.5
+   ]
+  },
+  {
+   "reference": "C21",
+   "part": "CC0603KRX7R9BB104",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    9.64,
+    9.64,
+    11.43,
+    11.43
+   ]
+  },
+  {
+   "reference": "C22",
+   "part": "CC0603KRX7R9BB104",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    3.21,
+    13.47,
+    4.5,
+    15.32
+   ]
+  },
+  {
+   "reference": "J1",
+   "part": "BH254VS-10P",
+   "face": "components",
+   "height": 10.5,
+   "bounds": [
+    -10.21,
+    21.47,
+    10.21,
+    30.53
+   ]
+  },
+  {
+   "reference": "U1",
+   "part": "ME6211C33M5G-N",
+   "face": "components",
+   "height": 1.25,
+   "bounds": [
+    14.1,
+    21.75,
+    17.1,
+    23.45
+   ]
+  },
+  {
+   "reference": "C5",
+   "part": "CL10A105KB8NNNC",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    18.55,
+    20.15,
+    19.45,
+    21.85
+   ]
+  },
+  {
+   "reference": "C6",
+   "part": "CL21A226MAQNNNE",
+   "face": "components",
+   "height": 1.25,
+   "bounds": [
+    13.55,
+    26.53,
+    15.65,
+    27.88
+   ]
+  },
+  {
+   "reference": "C7",
+   "part": "CL21A226MAQNNNE",
+   "face": "components",
+   "height": 1.25,
+   "bounds": [
+    -22.28,
+    10.45,
+    -20.92,
+    12.55
+   ]
+  },
+  {
+   "reference": "C8",
+   "part": "CL21A226MAQNNNE",
+   "face": "components",
+   "height": 1.25,
+   "bounds": [
+    20.92,
+    10.45,
+    22.28,
+    12.55
+   ]
+  },
+  {
+   "reference": "U2",
+   "part": "SN74LV1T34DBVR",
+   "face": "components",
+   "height": 1.45,
+   "bounds": [
+    -17.1,
+    21.75,
+    -14.1,
+    23.45
+   ]
+  },
+  {
+   "reference": "C9",
+   "part": "CC0603KRX7R9BB104",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    -13.45,
+    18.55,
+    -11.75,
+    19.45
+   ]
+  },
+  {
+   "reference": "R3",
+   "part": "0603WAF4700T5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    -17.25,
+    18.14,
+    -15.55,
+    19.06
+   ]
+  },
+  {
+   "reference": "R1",
+   "part": "0603WAF470JT5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    8.75,
+    33.54,
+    10.45,
+    34.46
+   ]
+  },
+  {
+   "reference": "R2",
+   "part": "0603WAF470JT5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    -10.45,
+    33.54,
+    -8.75,
+    34.46
+   ]
+  },
+  {
+   "reference": "SW1",
+   "part": "B3F-4000",
+   "face": "opposite",
+   "height": 4.3,
+   "bounds": [
+    -6.05,
+    -6.05,
+    6.05,
+    6.05
+   ]
+  }
+ ]
+}

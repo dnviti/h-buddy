@@ -1,0 +1,18 @@
+partdown 3
+part "USB recess cavity" {
+  // why: it is only the shape to remove from the base, not printed
+  material "PETG"
+  color "#9aa0a6"
+
+  // Flared flanks and ceiling of the plug recess
+  sketch recess_plan on xy {
+    outline = path([6.9757 mm, -69.2 mm], arc([11.4696 mm, -72.0081 mm], through: [9.6252 mm, -69.9598 mm]), line([26.6829 mm, -103.2 mm]), line([-31.4829 mm, -103.2 mm]), line([-16.2696 mm, -72.0081 mm]), arc([-11.7757 mm, -69.2 mm], through: [-14.4252 mm, -69.9598 mm]))
+  }
+  recess = extrude(recess_plan, 26.4 mm)
+  // Floor at 45° and vertical back
+  frame floor_plane = place(origin: [-63.4 mm, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  sketch floor_plan on floor_plane {
+    outline = polygon([[-68.2 mm, 7.7 mm], [-70.7 mm, 7.7 mm], [-84.4 mm, -6 mm], [-109.2 mm, -6 mm], [-109.2 mm, 40 mm], [-68.2 mm, 40 mm]])
+  }
+  floor = cut(floor_plan, outside: true)
+}

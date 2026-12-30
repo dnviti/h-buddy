@@ -1,2 +1,0 @@
-# Aggiunta a qualunque scheda con «./alto … banco»: comandi di prova dal seriale. Non è il firmware di casa.
-CONFIG_ALTO_PROVE=y

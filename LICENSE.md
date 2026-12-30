@@ -6,9 +6,9 @@ H-Buddy is open source. Different parts use different licences, all of the "shar
 
 | Part | Folders | Licence |
 |---|---|---|
-| **Hardware**: case, boards, prototype, fabric patterns, bill of materials | `scatola/`, `pcb/`, `prototipo/` (except scripts) | [CERN-OHL-S-2.0](LICENSES/CERN-OHL-S-2.0.txt) |
+| **Hardware**: case, boards, prototype, fabric patterns, bill of materials | `case/`, `pcb/`, `prototype/` (except scripts) | [CERN-OHL-S-2.0](LICENSES/CERN-OHL-S-2.0.txt) |
 | **Software**: firmware, web page, all `.py`, `.sh`, `.js` and `.mjs` scripts in any folder | `firmware/` and scripts | [GPL-3.0-or-later](LICENSES/GPL-3.0-or-later.txt), with the permission below |
-| **Documents and pictures**: manual, guides, README, drawings, renderings | `documenti/`, `*.md`, `*.png` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| **Documents and pictures**: manual, guides, README, drawings, renderings | `docs/`, `*.md`, `*.png` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
 
 Where two rows match, documents and pictures (`.md`, `.png`, the manual) follow the third row and scripts follow the second. Data files (`.json`, `.csv`, `.svg`) follow the folder they are in.
 
@@ -38,9 +38,9 @@ They keep their own licence.
 
 | What | Where | Licence |
 |---|---|---|
-| Wake-word models `okay_nabu`, `hey_jarvis`, the voice detector and the test recording | `firmware/components/voce/modelli/`, `firmware/components/voce/prova/okay_nabu.pcm` | Apache-2.0, see `LICENSE` and `NOTICE` there |
-| Some footprints, symbols and 3D shapes of electronic parts, from the [KiCad libraries](https://www.kicad.org/libraries/license/) | `pcb/`, and inside the 3D assembly in `scatola/solidcraft/` | CC-BY-SA-4.0 with the KiCad exception |
-| Font of the web page | `firmware/components/web/interfaccia/sorgenti/` | SIL Open Font License, see `OFL.txt` there |
+| Wake-word models `okay_nabu`, `hey_jarvis`, the voice detector and the test recording | `firmware/components/voice/models/`, `firmware/components/voice/sample/okay_nabu.pcm` | Apache-2.0, see `LICENSE` and `NOTICE` there |
+| Some footprints, symbols and 3D shapes of electronic parts, from the [KiCad libraries](https://www.kicad.org/libraries/license/) | `pcb/`, and inside the 3D assembly in `case/solidcraft/` | CC-BY-SA-4.0 with the KiCad exception |
+| Font of the web page | `firmware/components/web/ui/src/` | SIL Open Font License, see `OFL.txt` there |
 | ESP-IDF, esp-tflite-micro, esp-nn, mdns, mqtt, led_strip and others | downloaded when building | mostly Apache-2.0 |
 | ESP-SR (echo cancellation) and `esp_new_jpeg` | downloaded when building | Espressif's own licences: **only for use on Espressif chips** |
 

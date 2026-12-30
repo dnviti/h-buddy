@@ -1,8 +1,8 @@
 menu "H-Buddy"
-    config ALTO_PROVE
-        bool "Comandi di prova dal seriale"
+    config HB_TESTS
+        bool "Serial test commands"
         default n
         help
-            Solo per il banco di prova (ambiente «prove»): manda richieste al server web e provoca guasti dal cavo.
-            Non va nel firmware di casa.
+            Only for the test bench ("bench" option of ./hb): sends requests to the web server and causes faults over the cable.
+            It does not belong in the firmware for the home.
 endmenu

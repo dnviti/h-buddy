@@ -1,0 +1,729 @@
+{
+ "note": "Weights and times computed by ElegooSlicer, not measured. Nothing has been printed or assembled yet.",
+ "print": {
+  "project": "print/h-buddy_plates.3mf",
+  "printer": "Elegoo Centauri Carbon 2, 0.4 nozzle",
+  "program": "ElegooSlicer 1.5.3.5",
+  "layer_mm": 0.2,
+  "walls": 4,
+  "top_bottom_layers": 5,
+  "wall_generator": "Arachne",
+  "nozzle_c": 245,
+  "bed_c": 75,
+  "fan_percent": [
+   30,
+   50
+  ],
+  "bridge_fan_percent": 60,
+  "plates": [
+   {
+    "number": 1,
+    "name": "Tests (print this first)",
+    "minutes": 150,
+    "grams": 67.37,
+    "warnings": [
+     "It seems object test_base has floating cantilever. Please re-orient the object or enable support generation."
+    ],
+    "parts": {
+     "test_seal_a": 1,
+     "test_seal_b": 1,
+     "test_joint_tongue": 1,
+     "test_joint_groove": 1,
+     "test_bottom": 1,
+     "test_lower_ring": 1,
+     "test_dome": 1,
+     "test_base": 1,
+     "test_mic": 1,
+     "test_upper_ring": 1,
+     "mic_cap_x1": 1,
+     "test_disc": 1
+    }
+   },
+   {
+    "number": 2,
+    "name": "Dome and mic caps",
+    "minutes": 209,
+    "grams": 109.38,
+    "warnings": [],
+    "parts": {
+     "dome": 1,
+     "mic_cap": 4
+    }
+   },
+   {
+    "number": 3,
+    "name": "Dark 1 of 3 (base)",
+    "minutes": 103,
+    "grams": 52.86,
+    "warnings": [
+     "It seems object base has floating cantilever. Please re-orient the object or enable support generation."
+    ],
+    "parts": {
+     "base": 1
+    }
+   },
+   {
+    "number": 4,
+    "name": "Dark 2 of 3 (lower ring)",
+    "minutes": 63,
+    "grams": 25.25,
+    "warnings": [],
+    "parts": {
+     "lower_ring": 1
+    }
+   },
+   {
+    "number": 5,
+    "name": "Dark 3 of 3 (bottom, upper ring)",
+    "minutes": 173,
+    "grams": 76.69,
+    "warnings": [],
+    "parts": {
+     "bottom": 1,
+     "upper_ring": 1
+    }
+   },
+   {
+    "number": 6,
+    "name": "White parts",
+    "minutes": 52,
+    "grams": 28.02,
+    "warnings": [],
+    "parts": {
+     "top_disc": 1,
+     "button": 1
+    }
+   },
+   {
+    "number": 7,
+    "name": "Light ring",
+    "minutes": 9,
+    "grams": 2.98,
+    "warnings": [],
+    "parts": {
+     "light_ring": 1
+    }
+   },
+   {
+    "number": 8,
+    "name": "Inner parts",
+    "minutes": 317,
+    "grams": 148.54,
+    "warnings": [],
+    "parts": {
+     "chamber_front_left": 1,
+     "chamber_front_right": 1,
+     "duct": 2,
+     "chamber_rear_left": 1,
+     "chamber_rear_right": 1
+    }
+   }
+  ],
+  "total_minutes": 1076,
+  "total_grams": 511.1,
+  "grams_without_tests": 443.7,
+  "minutes_without_tests": 926
+ },
+ "parts": [
+  {
+   "name": "dome",
+   "file": "print/stl/dome.stl",
+   "quantity": 1,
+   "plate": 2,
+   "material": "PETG",
+   "color": "gray like the fabric",
+   "infill_percent": 20,
+   "supports": "no",
+   "brim_mm": 4.0,
+   "grams_each": 105.61,
+   "minutes_each": 198
+  },
+  {
+   "name": "mic_cap",
+   "file": "print/stl/mic_cap_x4.stl",
+   "quantity": 4,
+   "plate": 2,
+   "material": "PETG",
+   "color": "gray like the fabric",
+   "infill_percent": 20,
+   "supports": "no",
+   "brim_mm": 4.0,
+   "grams_each": 1.48,
+   "minutes_each": 9
+  },
+  {
+   "name": "upper_ring",
+   "file": "print/stl/upper_ring.stl",
+   "quantity": 1,
+   "plate": 5,
+   "material": "PETG",
+   "color": "dark",
+   "infill_percent": 100,
+   "supports": "no",
+   "brim_mm": 0.0,
+   "grams_each": 22.49,
+   "minutes_each": 55
+  },
+  {
+   "name": "lower_ring",
+   "file": "print/stl/lower_ring.stl",
+   "quantity": 1,
+   "plate": 4,
+   "material": "PETG",
+   "color": "dark",
+   "infill_percent": 100,
+   "supports": "no",
+   "brim_mm": 0.0,
+   "grams_each": 25.25,
+   "minutes_each": 63
+  },
+  {
+   "name": "base",
+   "file": "print/stl/base.stl",
+   "quantity": 1,
+   "plate": 3,
+   "material": "PETG",
+   "color": "dark",
+   "infill_percent": 100,
+   "supports": "no",
+   "brim_mm": 0.0,
+   "grams_each": 52.86,
+   "minutes_each": 103
+  },
+  {
+   "name": "bottom",
+   "file": "print/stl/bottom.stl",
+   "quantity": 1,
+   "plate": 5,
+   "material": "PETG",
+   "color": "dark",
+   "infill_percent": 100,
+   "supports": "no",
+   "brim_mm": 0.0,
+   "grams_each": 54.75,
+   "minutes_each": 121
+  },
+  {
+   "name": "top_disc",
+   "file": "print/stl/top_disc.stl",
+   "quantity": 1,
+   "plate": 6,
+   "material": "PETG",
+   "color": "white",
+   "infill_percent": 20,
+   "supports": "no",
+   "brim_mm": 0.0,
+   "grams_each": 26.09,
+   "minutes_each": 48
+  },
+  {
+   "name": "button",
+   "file": "print/stl/button.stl",
+   "quantity": 1,
+   "plate": 6,
+   "material": "PETG",
+   "color": "white",
+   "infill_percent": 20,
+   "supports": "no",
+   "brim_mm": 0.0,
+   "grams_each": 2.47,
+   "minutes_each": 8
+  },
+  {
+   "name": "light_ring",
+   "file": "print/stl/light_ring.stl",
+   "quantity": 1,
+   "plate": 7,
+   "material": "PETG",
+   "color": "natural or clear",
+   "infill_percent": 100,
+   "supports": "no",
+   "brim_mm": 0.0,
+   "grams_each": 2.98,
+   "minutes_each": 9
+  },
+  {
+   "name": "chamber_front_left",
+   "file": "print/stl/chamber_front_left.stl",
+   "quantity": 1,
+   "plate": 8,
+   "material": "PETG",
+   "color": "dark",
+   "infill_percent": 100,
+   "supports": "from plate only",
+   "brim_mm": 0.0,
+   "grams_each": 25.69,
+   "minutes_each": 59
+  },
+  {
+   "name": "chamber_front_right",
+   "file": "print/stl/chamber_front_right.stl",
+   "quantity": 1,
+   "plate": 8,
+   "material": "PETG",
+   "color": "dark",
+   "infill_percent": 100,
+   "supports": "from plate only",
+   "brim_mm": 0.0,
+   "grams_each": 25.68,
+   "minutes_each": 60
+  },
+  {
+   "name": "chamber_rear_left",
+   "file": "print/stl/chamber_rear_left.stl",
+   "quantity": 1,
+   "plate": 8,
+   "material": "PETG",
+   "color": "dark",
+   "infill_percent": 100,
+   "supports": "no",
+   "brim_mm": 0.0,
+   "grams_each": 43.86,
+   "minutes_each": 114
+  },
+  {
+   "name": "chamber_rear_right",
+   "file": "print/stl/chamber_rear_right.stl",
+   "quantity": 1,
+   "plate": 8,
+   "material": "PETG",
+   "color": "dark",
+   "infill_percent": 100,
+   "supports": "no",
+   "brim_mm": 0.0,
+   "grams_each": 43.86,
+   "minutes_each": 114
+  },
+  {
+   "name": "duct",
+   "file": "print/stl/duct_x2.stl",
+   "quantity": 2,
+   "plate": 8,
+   "material": "PETG",
+   "color": "dark",
+   "infill_percent": 100,
+   "supports": "from plate only",
+   "brim_mm": 0.0,
+   "grams_each": 6.1,
+   "minutes_each": 23
+  }
+ ],
+ "tests": [
+  {
+   "name": "test_dome",
+   "file": "print/test-pieces/test_dome.stl",
+   "quantity": 1,
+   "plate": 1,
+   "material": "PETG",
+   "color": "dark",
+   "infill_percent": 100,
+   "supports": "no",
+   "brim_mm": 0.0,
+   "grams_each": 4.47,
+   "minutes_each": 19,
+   "used_for": "with test_lower_ring: the fabric holds"
+  },
+  {
+   "name": "test_lower_ring",
+   "file": "print/test-pieces/test_lower_ring.stl",
+   "quantity": 1,
+   "plate": 1,
+   "material": "PETG",
+   "color": "dark",
+   "infill_percent": 100,
+   "supports": "no",
+   "brim_mm": 0.0,
+   "grams_each": 4.46,
+   "minutes_each": 15,
+   "used_for": "with test_base: snap; with test_dome and two 2.2 × 10 screws: fabric"
+  },
+  {
+   "name": "test_base",
+   "file": "print/test-pieces/test_base.stl",
+   "quantity": 1,
+   "plate": 1,
+   "material": "PETG",
+   "color": "dark",
+   "infill_percent": 100,
+   "supports": "no",
+   "brim_mm": 0.0,
+   "grams_each": 5.51,
+   "minutes_each": 35,
+   "used_for": "inside test_lower_ring: base snap; with test_bottom: hook"
+  },
+  {
+   "name": "test_bottom",
+   "file": "print/test-pieces/test_bottom.stl",
+   "quantity": 1,
+   "plate": 1,
+   "material": "PETG",
+   "color": "dark",
+   "infill_percent": 100,
+   "supports": "no",
+   "brim_mm": 0.0,
+   "grams_each": 7.41,
+   "minutes_each": 31,
+   "used_for": "inside test_base: turning hook"
+  },
+  {
+   "name": "test_upper_ring",
+   "file": "print/test-pieces/test_upper_ring.stl",
+   "quantity": 1,
+   "plate": 1,
+   "material": "PETG",
+   "color": "dark",
+   "infill_percent": 100,
+   "supports": "no",
+   "brim_mm": 0.0,
+   "grams_each": 2.68,
+   "minutes_each": 11,
+   "used_for": "with test_disc: top disc snap"
+  },
+  {
+   "name": "test_disc",
+   "file": "print/test-pieces/test_disc.stl",
+   "quantity": 1,
+   "plate": 1,
+   "material": "PETG",
+   "color": "dark",
+   "infill_percent": 100,
+   "supports": "no",
+   "brim_mm": 0.0,
+   "grams_each": 1.89,
+   "minutes_each": 13,
+   "used_for": "with test_upper_ring: top disc snap"
+  },
+  {
+   "name": "test_mic",
+   "file": "print/test-pieces/test_mic.stl",
+   "quantity": 1,
+   "plate": 1,
+   "material": "PETG",
+   "color": "dark",
+   "infill_percent": 100,
+   "supports": "no",
+   "brim_mm": 0.0,
+   "grams_each": 3.15,
+   "minutes_each": 11,
+   "used_for": "with mic_cap_x1: microphone fabric"
+  },
+  {
+   "name": "test_joint_tongue",
+   "file": "print/test-pieces/test_joint_tongue.stl",
+   "quantity": 1,
+   "plate": 1,
+   "material": "PETG",
+   "color": "dark",
+   "infill_percent": 100,
+   "supports": "no",
+   "brim_mm": 0.0,
+   "grams_each": 10.27,
+   "minutes_each": 20,
+   "used_for": "to be glued to test_joint_groove"
+  },
+  {
+   "name": "test_joint_groove",
+   "file": "print/test-pieces/test_joint_groove.stl",
+   "quantity": 1,
+   "plate": 1,
+   "material": "PETG",
+   "color": "dark",
+   "infill_percent": 100,
+   "supports": "no",
+   "brim_mm": 0.0,
+   "grams_each": 10.16,
+   "minutes_each": 20,
+   "used_for": "to be glued to test_joint_tongue"
+  },
+  {
+   "name": "test_seal_a",
+   "file": "print/test-pieces/test_seal_a.stl",
+   "quantity": 1,
+   "plate": 1,
+   "material": "PETG",
+   "color": "dark",
+   "infill_percent": 100,
+   "supports": "no",
+   "brim_mm": 0.0,
+   "grams_each": 12.67,
+   "minutes_each": 28,
+   "used_for": "with test_seal_b, 3 mm foam and four 3 × 10 screws: air tightness"
+  },
+  {
+   "name": "test_seal_b",
+   "file": "print/test-pieces/test_seal_b.stl",
+   "quantity": 1,
+   "plate": 1,
+   "material": "PETG",
+   "color": "dark",
+   "infill_percent": 100,
+   "supports": "no",
+   "brim_mm": 0.0,
+   "grams_each": 9.12,
+   "minutes_each": 17,
+   "used_for": "with test_seal_a: air tightness"
+  },
+  {
+   "name": "mic_cap_x1",
+   "file": "print/test-pieces/mic_cap_x1.stl",
+   "quantity": 1,
+   "plate": 1,
+   "material": "PETG",
+   "color": "dark",
+   "infill_percent": 20,
+   "supports": "no",
+   "brim_mm": 4.0,
+   "grams_each": 1.48,
+   "minutes_each": 9,
+   "used_for": "inside test_mic: microphone fabric"
+  }
+ ],
+ "screws": {
+  "total": 34,
+  "per_size": {
+   "2.2 × 10 mm": 20,
+   "2.2 × 8 mm": 2,
+   "2 × 6 mm": 4,
+   "3 × 10 mm": 8
+  },
+  "groups": [
+   {
+    "joint": "Lower ring to dome",
+    "screw": "2.2 × 10 mm",
+    "type": "thread-forming for plastic, socket cap head",
+    "quantity": 8,
+    "where": "from below, crosswise; they pull the fabric",
+    "tool": "1.5 mm hex key"
+   },
+   {
+    "joint": "Upper ring to dome",
+    "screw": "2.2 × 10 mm",
+    "type": "thread-forming for plastic, socket cap head",
+    "quantity": 8,
+    "where": "from below, crosswise; they hold the fabric at the mouth",
+    "tool": "1.5 mm hex key, shank at least 60 mm"
+   },
+   {
+    "joint": "Chambers to lower ring",
+    "screw": "2.2 × 10 mm",
+    "type": "thread-forming for plastic, socket cap head",
+    "quantity": 4,
+    "where": "from below, two per chamber",
+    "tool": "1.5 mm hex key"
+   },
+   {
+    "joint": "Chambers to upper ring",
+    "screw": "2.2 × 8 mm",
+    "type": "thread-forming for plastic, socket cap head",
+    "quantity": 2,
+    "where": "from the mouth, one per chamber, before the top disc",
+    "tool": "1.5 mm hex key"
+   },
+   {
+    "joint": "Control board to top disc",
+    "screw": "2 × 6 mm",
+    "type": "thread-forming for plastic, socket cap head",
+    "quantity": 4,
+    "where": "from the component side, crosswise; they press the four microphones",
+    "tool": "1.5 mm hex key"
+   },
+   {
+    "joint": "Speakers to chambers",
+    "screw": "3 × 10 mm",
+    "type": "thread-forming for plastic, socket cap head",
+    "quantity": 8,
+    "where": "from the front, four per speaker, crosswise",
+    "tool": "2 mm hex key"
+   }
+  ],
+  "inserts": 0,
+  "nuts": 0,
+  "spare": "about ten per size: the test pieces need them too"
+ },
+ "foams": [
+  {
+   "name": "Mic gasket",
+   "thickness_mm": 2.0,
+   "mounted_mm": 1.4,
+   "quantity": 4,
+   "size": "Ø 6.4 mm, hole Ø 2.5",
+   "where": "between each mic cap and the control board",
+   "cells": "closed"
+  },
+  {
+   "name": "Support foam",
+   "thickness_mm": 2.0,
+   "mounted_mm": 1.5,
+   "quantity": 2,
+   "size": "Ø 9 mm",
+   "where": "on the two tall rests of the bottom, under the chambers",
+   "cells": "closed"
+  },
+  {
+   "name": "Foam washer",
+   "thickness_mm": 1.5,
+   "mounted_mm": 1.0,
+   "quantity": 4,
+   "size": "Ø 8 mm, hole Ø 5.2",
+   "where": "on the chamber ears, under the lower ring",
+   "cells": "closed"
+  },
+  {
+   "name": "Speaker gasket",
+   "thickness_mm": 2.0,
+   "mounted_mm": 1.4,
+   "quantity": 2,
+   "size": "46 × 46 mm, hole Ø 40.5, four holes Ø 3.3 at 35.5 spacing",
+   "where": "between speaker flange and front shell",
+   "cells": "closed"
+  },
+  {
+   "name": "Duct gasket",
+   "thickness_mm": 3.0,
+   "mounted_mm": 1.7,
+   "quantity": 2,
+   "size": "46 × 46 mm outside, 41 × 41 inside",
+   "where": "between speaker and duct",
+   "cells": "closed"
+  },
+  {
+   "name": "Grille gasket",
+   "thickness_mm": 3.0,
+   "mounted_mm": 1.57,
+   "quantity": 2,
+   "size": "shaped frame, on the pattern",
+   "where": "curved edge of the duct, against the dome",
+   "cells": "closed",
+   "alternative_strip_mm": [
+    2.5,
+    165.7
+   ]
+  }
+ ],
+ "fabric": [
+  {
+   "name": "Dome fabric",
+   "quantity": 1,
+   "diameter_mm": 226,
+   "hole_mm": 49,
+   "slits": 16,
+   "slit_mm": 8,
+   "red_line_mm": 184,
+   "blue_line_mm": 80,
+   "stretch_percent": 35,
+   "min_elongation_percent": 60,
+   "thickness_mm": 0.6,
+   "allowed_thickness_mm": [
+    0.45,
+    0.8
+   ]
+  },
+  {
+   "name": "Microphone fabric",
+   "quantity": 4,
+   "diameter_mm": 38,
+   "trim_to_mm": 3
+  }
+ ],
+ "purchases": [
+  {
+   "name": "Dayton Audio DMA45-8 speaker",
+   "quantity": 2,
+   "size": "flange 46 × 46 × 3 mm, depth 26.1 mm"
+  },
+  {
+   "name": "Main board v1.2",
+   "quantity": 1,
+   "size": "65 × 55 mm"
+  },
+  {
+   "name": "Control board v1.1",
+   "quantity": 1,
+   "size": "Ø 79 mm"
+  },
+  {
+   "name": "2 × 5 ribbon cable with two connectors",
+   "quantity": 1,
+   "size": "2.54 mm pitch"
+  },
+  {
+   "name": "Adhesive foot",
+   "quantity": 4,
+   "size": "Ø 12.7 × 3.5 mm"
+  },
+  {
+   "name": "Rubber or TPU grommet",
+   "quantity": 2,
+   "size": "Ø 4.4 mm, hole Ø 2.4, 2.5 long",
+   "note": "in the STEP assembly but not in design.md; the silicone closes the hole anyway"
+  },
+  {
+   "name": "4-way stretch mesh",
+   "quantity": 1,
+   "size": "40 × 30 cm, about 0.6 mm"
+  },
+  {
+   "name": "Closed-cell adhesive foam, 1.5 mm",
+   "quantity": 1,
+   "size": "5 × 5 cm offcut"
+  },
+  {
+   "name": "Closed-cell adhesive foam, 2 mm",
+   "quantity": 1,
+   "size": "15 × 10 cm offcut"
+  },
+  {
+   "name": "Closed-cell adhesive foam, 3 mm",
+   "quantity": 1,
+   "size": "15 × 15 cm sheet"
+  },
+  {
+   "name": "Two-part epoxy glue, slow",
+   "quantity": 1,
+   "size": "25 ml",
+   "where": "chamber joint and ducts"
+  },
+  {
+   "name": "Neutral silicone",
+   "quantity": 1,
+   "size": "tube",
+   "where": "cable hole of the chambers"
+  },
+  {
+   "name": "Two-wire cable with 2-pin JST-PH connector",
+   "quantity": 2,
+   "size": "about 15-20 cm each"
+  },
+  {
+   "name": "Polyester wadding",
+   "quantity": 1,
+   "size": "1.5-2 g per chamber"
+  },
+  {
+   "name": "USB-C cable and 5 V 3 A power supply",
+   "quantity": 1,
+   "size": "plug overmould at most 13.6 × 8 mm"
+  }
+ ],
+ "tools": [
+  "1.5 mm hex key, shank at least 60 mm",
+  "2 mm hex key",
+  "1.8, 1.9 and 2.6 mm drill bits to turn by hand",
+  "120 grit sandpaper",
+  "scissors, craft knife, compass",
+  "flat screwdriver to reopen the bottom"
+ ],
+ "assembly_order": [
+  "complete top disc, on the bench",
+  "two complete chambers, on the bench",
+  "upper ring and fabric on the dome",
+  "two ducts",
+  "lower ring",
+  "two chambers",
+  "top disc snapped in",
+  "base snapped on",
+  "main board on the bottom",
+  "bottom turned and feet"
+ ],
+ "before_the_disc": "Test all the electronics: once the top disc has snapped in, with the chambers fitted, there is no verified way to remove it."
+}

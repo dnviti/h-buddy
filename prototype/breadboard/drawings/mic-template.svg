@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297" font-family="DejaVu Sans, Arial, sans-serif"><rect width="100%" height="100%" fill="#fff"/>
+<text x="105.00" y="16.00" font-size="7" text-anchor="middle" font-weight="bold" fill="#1c2733">H-Buddy · Microphone template, scale 1:1</text>
+<text x="105.00" y="23.00" font-size="3.6" text-anchor="middle" font-weight="normal" fill="#1c2733">Print at 100%, without “fit to page”. Glue onto stiff card and cut out the circle.</text>
+<circle cx="105.00" cy="112.00" r="49.00" fill="none" stroke="#222" stroke-width="0.4"/>
+<circle cx="105.00" cy="112.00" r="35.00" fill="none" stroke="#9aa5b1" stroke-width="0.25" stroke-dasharray="2 1.5"/>
+<circle cx="105.00" cy="112.00" r="12.00" fill="none" stroke="#9aa5b1" stroke-width="0.3"/>
+<text x="105.00" y="113.00" font-size="3.2" text-anchor="middle" font-weight="normal" fill="#667">button</text>
+<g transform="translate(70.00 112.00) rotate(-180.0)"><rect x="-23.3" y="-2.25" width="25" height="4.5" fill="#ffe8a3" stroke="#8a6d1b" stroke-width=".25"/></g>
+<circle cx="70.00" cy="112.00" r="1.00" fill="#fff" stroke="#d62828" stroke-width="0.4"/>
+<text x="61.60" y="113.00" font-size="4.2" text-anchor="middle" font-weight="bold" fill="#1c2733">M1</text>
+<text x="61.60" y="116.60" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#445">left</text>
+<g transform="translate(140.00 112.00) rotate(-0.0)"><rect x="-23.3" y="-2.25" width="25" height="4.5" fill="#ffe8a3" stroke="#8a6d1b" stroke-width=".25"/></g>
+<circle cx="140.00" cy="112.00" r="1.00" fill="#fff" stroke="#d62828" stroke-width="0.4"/>
+<text x="148.40" y="113.00" font-size="4.2" text-anchor="middle" font-weight="bold" fill="#1c2733">M2</text>
+<text x="148.40" y="116.60" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#445">right</text>
+<g transform="translate(105.00 147.00) rotate(90.0)"><rect x="-23.3" y="-2.25" width="25" height="4.5" fill="#ffe8a3" stroke="#8a6d1b" stroke-width=".25"/></g>
+<circle cx="105.00" cy="147.00" r="1.00" fill="#fff" stroke="#d62828" stroke-width="0.4"/>
+<text x="105.00" y="156.40" font-size="4.2" text-anchor="middle" font-weight="bold" fill="#1c2733">M3</text>
+<text x="105.00" y="160.00" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#445">front</text>
+<g transform="translate(105.00 77.00) rotate(-90.0)"><rect x="-23.3" y="-2.25" width="25" height="4.5" fill="#ffe8a3" stroke="#8a6d1b" stroke-width=".25"/></g>
+<circle cx="105.00" cy="77.00" r="1.00" fill="#fff" stroke="#d62828" stroke-width="0.4"/>
+<text x="105.00" y="69.60" font-size="4.2" text-anchor="middle" font-weight="bold" fill="#1c2733">M4</text>
+<text x="105.00" y="73.20" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#445">back</text>
+<text x="105.00" y="170.00" font-size="4.5" text-anchor="middle" font-weight="bold" fill="#1b6b33">FRONT, towards the person speaking</text>
+<path d="M105,172.5 V180 M102.5,177 L105,180 L107.5,177" fill="none" stroke="#1b6b33" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+<text x="24.00" y="192.00" font-size="3.6" text-anchor="start" font-weight="normal" fill="#1c2733">Small red circle = sound hole: make it with a 2 mm drill bit.</text>
+<text x="24.00" y="198.00" font-size="3.6" text-anchor="start" font-weight="normal" fill="#1c2733">Yellow strip = flex strip, under the card, with the side WITHOUT the chip against the hole.</text>
+<text x="24.00" y="204.00" font-size="3.6" text-anchor="start" font-weight="normal" fill="#1c2733">Neighbours at 49.5 mm, opposite ones at 70 mm: these are the distances in the real case.</text>
+<text x="24.00" y="210.00" font-size="3.6" text-anchor="start" font-weight="normal" fill="#1c2733">Fix it with paper tape at the edges. No tape or glue on the hole.</text>
+<text x="24.00" y="226.00" font-size="4.4" text-anchor="start" font-weight="bold" fill="#1c2733">Where to put the speakers for the echo test (side view, not to scale)</text>
+<path d="M24,275 H186" fill="none" stroke="#333" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="60.00" y="245.00" width="26.00" height="30.00" fill="#eee6d4" stroke="#7a6a45" stroke-width="0.4"/>
+<text x="73.00" y="262.00" font-size="3.2" text-anchor="middle" font-weight="normal" fill="#1c2733">box</text>
+<text x="73.00" y="266.00" font-size="3.2" text-anchor="middle" font-weight="normal" fill="#1c2733">9 cm high</text>
+<rect x="55.00" y="243.00" width="36.00" height="2.00" fill="#ffe8a3" stroke="#8a6d1b" stroke-width="0.3"/>
+<text x="73.00" y="240.50" font-size="3.2" text-anchor="middle" font-weight="bold" fill="#1c2733">template</text>
+<rect x="92.00" y="254.00" width="7.00" height="13.00" fill="#c6cace" stroke="#333" stroke-width="0.4"/>
+<text x="104.00" y="258.00" font-size="3.2" text-anchor="start" font-weight="normal" fill="#1c2733">speaker: centre 4.5 cm above the table, 6 cm from the template centre,</text>
+<text x="104.00" y="262.50" font-size="3.2" text-anchor="start" font-weight="normal" fill="#1c2733">one to the right and one to the left of the front, turned outwards by 45°</text>
+<path d="M24,284 H74 M24,282 V286 M74,282 V286" fill="none" stroke="#111" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="77.00" y="285.20" font-size="3.4" text-anchor="start" font-weight="normal" fill="#1c2733">this line must measure 50 mm</text>
+</svg>

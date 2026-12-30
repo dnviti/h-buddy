@@ -1,0 +1,776 @@
+{
+ "board": "main",
+ "thickness": 1.6,
+ "note": "Main board, 65 × 55 mm, 4 layers: power, ESP32-S31, amplifiers, connectors.",
+ "outline": [
+  65.0,
+  55.0
+ ],
+ "corner_radius": 3.5,
+ "holes": {
+  "diameter": 2.7,
+  "centers": [
+   [
+    3.5,
+    3.5
+   ],
+   [
+    61.5,
+    3.5
+   ],
+   [
+    3.5,
+    51.5
+   ],
+   [
+    61.5,
+    51.5
+   ]
+  ]
+ },
+ "usb_c": {
+  "x": 31.4,
+  "protrusion": 1.0,
+  "z_center": 1.63
+ },
+ "antenna": [
+  -6.0,
+  11.2,
+  0.0,
+  29.2
+ ],
+ "components": [
+  {
+   "reference": "U1",
+   "part": "ESP32-S31-WROOM-1-N16R16V",
+   "face": "components",
+   "height": 3.25,
+   "bounds": [
+    -6.05,
+    11.15,
+    19.55,
+    29.25
+   ]
+  },
+  {
+   "reference": "J1",
+   "part": "TYPE-C-31-M-12",
+   "face": "components",
+   "height": 3.26,
+   "bounds": [
+    26.88,
+    -1.05,
+    35.92,
+    6.35
+   ]
+  },
+  {
+   "reference": "U2",
+   "part": "USBLC6-2SC6",
+   "face": "components",
+   "height": 1.45,
+   "bounds": [
+    25.15,
+    8.25,
+    26.85,
+    11.25
+   ]
+  },
+  {
+   "reference": "R1",
+   "part": "0603WAF5101T5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    26.75,
+    12.54,
+    28.45,
+    13.46
+   ]
+  },
+  {
+   "reference": "R2",
+   "part": "0603WAF5101T5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    34.14,
+    8.75,
+    35.06,
+    10.45
+   ]
+  },
+  {
+   "reference": "R10",
+   "part": "0603WAF220JT5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    21.1,
+    8.34,
+    22.8,
+    9.26
+   ]
+  },
+  {
+   "reference": "R11",
+   "part": "0603WAF220JT5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    21.1,
+    10.24,
+    22.8,
+    11.16
+   ]
+  },
+  {
+   "reference": "D1",
+   "part": "SMF5.0A",
+   "face": "components",
+   "height": 1.1,
+   "bounds": [
+    39.15,
+    1.45,
+    42.05,
+    3.35
+   ]
+  },
+  {
+   "reference": "C1",
+   "part": "CL10A105KB8NNNC",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    38.35,
+    4.95,
+    40.05,
+    5.85
+   ]
+  },
+  {
+   "reference": "U3",
+   "part": "TPS2553DBVR",
+   "face": "components",
+   "height": 1.45,
+   "bounds": [
+    39.75,
+    7.8,
+    41.45,
+    10.8
+   ]
+  },
+  {
+   "reference": "R3",
+   "part": "0603WAF1502T5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    43.55,
+    7.89,
+    45.25,
+    8.81
+   ]
+  },
+  {
+   "reference": "C3",
+   "part": "RVT220UF10V67RV0037",
+   "face": "components",
+   "height": 5.4,
+   "bounds": [
+    46.55,
+    0.85,
+    53.25,
+    7.55
+   ]
+  },
+  {
+   "reference": "U4",
+   "part": "TLV62569DBVR",
+   "face": "components",
+   "height": 1.45,
+   "bounds": [
+    48.42,
+    13.1,
+    50.12,
+    16.1
+   ]
+  },
+  {
+   "reference": "L1",
+   "part": "FNR4030S2R2MT",
+   "face": "components",
+   "height": 3.0,
+   "bounds": [
+    42.55,
+    11.95,
+    46.65,
+    16.05
+   ]
+  },
+  {
+   "reference": "C4",
+   "part": "CL21A226MAQNNNE",
+   "face": "components",
+   "height": 1.25,
+   "bounds": [
+    53.19,
+    12.15,
+    54.54,
+    14.25
+   ]
+  },
+  {
+   "reference": "C5",
+   "part": "CC0603KRX7R9BB104",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    51.66,
+    13.58,
+    52.56,
+    15.28
+   ]
+  },
+  {
+   "reference": "C6",
+   "part": "CL21A226MAQNNNE",
+   "face": "components",
+   "height": 1.25,
+   "bounds": [
+    39.32,
+    13.15,
+    40.68,
+    15.25
+   ]
+  },
+  {
+   "reference": "C7",
+   "part": "CL21A226MAQNNNE",
+   "face": "components",
+   "height": 1.25,
+   "bounds": [
+    36.93,
+    13.15,
+    38.28,
+    15.25
+   ]
+  },
+  {
+   "reference": "R4",
+   "part": "0603WAF1003T5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    48.75,
+    17.74,
+    50.45,
+    18.66
+   ]
+  },
+  {
+   "reference": "R5",
+   "part": "0603WAF2202T5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    48.75,
+    19.54,
+    50.45,
+    20.46
+   ]
+  },
+  {
+   "reference": "C9",
+   "part": "CC0603KRX7R9BB104",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    2.1,
+    7.6,
+    3.0,
+    9.3
+   ]
+  },
+  {
+   "reference": "C8",
+   "part": "CL21A226MAQNNNE",
+   "face": "components",
+   "height": 1.25,
+   "bounds": [
+    4.72,
+    7.25,
+    6.08,
+    9.35
+   ]
+  },
+  {
+   "reference": "R6",
+   "part": "0603WAF1002T5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    7.54,
+    7.65,
+    8.46,
+    9.35
+   ]
+  },
+  {
+   "reference": "C10",
+   "part": "CL10A105KB8NNNC",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    9.25,
+    7.65,
+    10.15,
+    9.35
+   ]
+  },
+  {
+   "reference": "R20",
+   "part": "0603WAF4700T5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    10.94,
+    7.65,
+    11.86,
+    9.35
+   ]
+  },
+  {
+   "reference": "R21",
+   "part": "0603WAF1002T5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    12.64,
+    7.65,
+    13.56,
+    9.35
+   ]
+  },
+  {
+   "reference": "R22",
+   "part": "0603WAF4700T5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    14.34,
+    7.65,
+    15.26,
+    9.35
+   ]
+  },
+  {
+   "reference": "R9",
+   "part": "0603WAF1002T5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    21.45,
+    20.04,
+    23.15,
+    20.96
+   ]
+  },
+  {
+   "reference": "R16",
+   "part": "0603WAF470JT5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    21.45,
+    22.84,
+    23.15,
+    23.76
+   ]
+  },
+  {
+   "reference": "R8",
+   "part": "0603WAF1002T5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    20.79,
+    26.75,
+    21.71,
+    28.45
+   ]
+  },
+  {
+   "reference": "R7",
+   "part": "0603WAF1002T5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    19.14,
+    31.35,
+    20.06,
+    33.05
+   ]
+  },
+  {
+   "reference": "R14",
+   "part": "0603WAF470JT5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    14.04,
+    31.35,
+    14.96,
+    33.05
+   ]
+  },
+  {
+   "reference": "R15",
+   "part": "0603WAF470JT5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    12.34,
+    31.35,
+    13.26,
+    33.05
+   ]
+  },
+  {
+   "reference": "R13",
+   "part": "0603WAF470JT5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    10.64,
+    31.35,
+    11.56,
+    33.05
+   ]
+  },
+  {
+   "reference": "R12",
+   "part": "0603WAF4700T5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    4.84,
+    31.55,
+    5.76,
+    33.25
+   ]
+  },
+  {
+   "reference": "SW1",
+   "part": "TS-1187A-B-A-B",
+   "face": "components",
+   "height": 1.5,
+   "bounds": [
+    29.7,
+    46.0,
+    36.3,
+    51.2
+   ]
+  },
+  {
+   "reference": "SW2",
+   "part": "TS-1187A-B-A-B",
+   "face": "components",
+   "height": 1.5,
+   "bounds": [
+    38.1,
+    46.0,
+    44.7,
+    51.2
+   ]
+  },
+  {
+   "reference": "J6",
+   "part": "HX PZ2.54-1x6P TP-YQ",
+   "face": "components",
+   "height": 8.6,
+   "bounds": [
+    9.83,
+    45.41,
+    25.17,
+    50.59
+   ]
+  },
+  {
+   "reference": "R27",
+   "part": "0603WAF1003T5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    37.15,
+    21.84,
+    38.85,
+    22.76
+   ]
+  },
+  {
+   "reference": "LED1",
+   "part": "KT-0603R",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    25.75,
+    15.95,
+    27.45,
+    16.85
+   ]
+  },
+  {
+   "reference": "R26",
+   "part": "0603WAF5101T5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    25.75,
+    17.94,
+    27.45,
+    18.86
+   ]
+  },
+  {
+   "reference": "U5",
+   "part": "MAX98357AETE+T",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    46.85,
+    40.05,
+    49.95,
+    43.15
+   ]
+  },
+  {
+   "reference": "U6",
+   "part": "MAX98357AETE+T",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    46.85,
+    28.45,
+    49.95,
+    31.55
+   ]
+  },
+  {
+   "reference": "FB1",
+   "part": "BLM21PG221SN1D",
+   "face": "components",
+   "height": 1.05,
+   "bounds": [
+    51.5,
+    40.1,
+    53.6,
+    41.1
+   ]
+  },
+  {
+   "reference": "FB2",
+   "part": "BLM21PG221SN1D",
+   "face": "components",
+   "height": 1.05,
+   "bounds": [
+    51.5,
+    42.1,
+    53.6,
+    43.1
+   ]
+  },
+  {
+   "reference": "FB3",
+   "part": "BLM21PG221SN1D",
+   "face": "components",
+   "height": 1.05,
+   "bounds": [
+    51.5,
+    28.5,
+    53.6,
+    29.5
+   ]
+  },
+  {
+   "reference": "FB4",
+   "part": "BLM21PG221SN1D",
+   "face": "components",
+   "height": 1.05,
+   "bounds": [
+    51.5,
+    30.5,
+    53.6,
+    31.5
+   ]
+  },
+  {
+   "reference": "C15",
+   "part": "CC0603JRNPO9BN221",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    52.45,
+    38.15,
+    54.15,
+    39.05
+   ]
+  },
+  {
+   "reference": "C16",
+   "part": "CC0603JRNPO9BN221",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    52.45,
+    44.15,
+    54.15,
+    45.05
+   ]
+  },
+  {
+   "reference": "C17",
+   "part": "CC0603JRNPO9BN221",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    52.45,
+    26.55,
+    54.15,
+    27.45
+   ]
+  },
+  {
+   "reference": "C18",
+   "part": "CC0603JRNPO9BN221",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    52.45,
+    32.55,
+    54.15,
+    33.45
+   ]
+  },
+  {
+   "reference": "C12",
+   "part": "CC0603KRX7R9BB104",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    48.45,
+    37.75,
+    50.15,
+    38.65
+   ]
+  },
+  {
+   "reference": "C11",
+   "part": "CL21A226MAQNNNE",
+   "face": "components",
+   "height": 1.25,
+   "bounds": [
+    47.95,
+    35.62,
+    50.05,
+    36.97
+   ]
+  },
+  {
+   "reference": "C14",
+   "part": "CC0603KRX7R9BB104",
+   "face": "components",
+   "height": 0.8,
+   "bounds": [
+    48.45,
+    26.15,
+    50.15,
+    27.05
+   ]
+  },
+  {
+   "reference": "C13",
+   "part": "CL21A226MAQNNNE",
+   "face": "components",
+   "height": 1.25,
+   "bounds": [
+    47.95,
+    24.03,
+    50.05,
+    25.38
+   ]
+  },
+  {
+   "reference": "R23",
+   "part": "0603WAF1002T5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    44.54,
+    37.75,
+    45.46,
+    39.45
+   ]
+  },
+  {
+   "reference": "R24",
+   "part": "0603WAF2203T5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    45.14,
+    25.35,
+    46.06,
+    27.05
+   ]
+  },
+  {
+   "reference": "R25",
+   "part": "0603WAF0000T5E",
+   "face": "components",
+   "height": 0.5,
+   "bounds": [
+    46.95,
+    45.54,
+    48.65,
+    46.46
+   ]
+  },
+  {
+   "reference": "J4",
+   "part": "S2B-PH-SM4-TB(LF)(SN)",
+   "face": "components",
+   "height": 5.5,
+   "bounds": [
+    56.75,
+    37.6,
+    64.45,
+    45.6
+   ]
+  },
+  {
+   "reference": "J5",
+   "part": "S2B-PH-SM4-TB(LF)(SN)",
+   "face": "components",
+   "height": 5.5,
+   "bounds": [
+    56.75,
+    26.6,
+    64.45,
+    34.6
+   ]
+  },
+  {
+   "reference": "J2",
+   "part": "BH254VS-10P",
+   "face": "components",
+   "height": 10.5,
+   "bounds": [
+    22.79,
+    25.47,
+    43.21,
+    34.53
+   ]
+  }
+ ]
+}
