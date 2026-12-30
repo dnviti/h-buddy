@@ -1,0 +1,6 @@
+set(sorgenti "main.cpp")
+if(CONFIG_ALTO_PROVE)
+    list(APPEND sorgenti "prove.cpp" "montaggio.cpp")
+endif()
+idf_component_register(SRCS ${sorgenti} REQUIRES comune sistema web assistente bluetooth $ENV{ALTO_VOCE} esp_event PRIV_REQUIRES esp_driver_uart esp_driver_usb_serial_jtag esp_driver_gpio esp_wifi app_update bootloader_support esp_partition spi_flash esp_timer)
+target_compile_options(${COMPONENT_LIB} PRIVATE -Wall -Wextra)

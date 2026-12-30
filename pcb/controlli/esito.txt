@@ -1,0 +1,93 @@
+ok	tabella 3-1 completa e uguale alla tabella 3-2	61 piedini, 55 riletti
+ok	69 piazzole come nel disegno 11-1	scarto massimo 0.007 mm
+ok	verso della numerazione (figura 3-1)	
+ok	GPIO uguali a componenti.json e al firmware	PDM_CLK 47, MIC_A 44, MIC_B 42, BCLK 48, WS 46, AMP_DIN 38, TASTO 3, LUCE 1
+ok	GPIO47 (piedino 33) → PDM_CLK	rete PDM_CLK_ESP, poi una resistenza in serie
+ok	GPIO44 (piedino 30) → MIC_A	diretto dal cavo piatto
+ok	GPIO42 (piedino 28) → MIC_B	diretto dal cavo piatto
+ok	GPIO48 (piedino 56) → BCLK	rete BCLK_ESP, poi una resistenza in serie
+ok	GPIO46 (piedino 32) → WS	rete WS_ESP, poi una resistenza in serie
+ok	GPIO38 (piedino 23) → AMP_DIN	rete DIN_ESP, poi una resistenza in serie
+ok	GPIO3 (piedino 5) → TASTO	rete TASTO_ESP, poi una resistenza in serie
+ok	GPIO1 (piedino 9) → LUCE	rete LUCE_ESP, poi una resistenza in serie
+ok	GPIO45, riserva di BCLK, sulla stessa rete di GPIO48	
+ok	USB Serial/JTAG: GPIO33 = D-, GPIO34 = D+	
+ok	presa USB: A6/B6 = D+, A7/B7 = D-, diodi in mezzo	
+ok	piedini 3V3, EN, massa	
+ok	nessun altro piedino collegato	21 usati, 40 liberi
+ok	GPIO61 tirato su	R7 10k, nessun condensatore; alto = parte dalla flash; tasto BOOT a massa
+ok	GPIO60 tirato su	R8 10k, nessun condensatore; alto: con 61 basso entra in scaricamento
+ok	GPIO37 tirato su	R9 10k, nessun condensatore; alto = JTAG via USB
+ok	GPIO36 libero	tirato su dentro il modulo (nota 2 della tabella)
+ok	BOOT e RESET	
+ok	ritardo di EN come da Espressif	10k × 1 µF = 10 ms
+ok	UART di servizio incrociabile	J6: 1 GND, 2 TX, 3 RX, 4 EN, 5 BOOT, 6 3V3
+ok	M1: foro del suono	(-35.00; 0.00) visto da sopra, sinistra
+ok	M1: piedini (tabella 9)	1 DATI_A, 2 VDD, 3 clock, 4 SELECT a GND, 5 massa
+ok	M2: foro del suono	(35.00; 0.00) visto da sopra, destra
+ok	M2: piedini (tabella 9)	1 DATI_A, 2 VDD, 3 clock, 4 SELECT a 3V3_MIC, 5 massa
+ok	M3: foro del suono	(0.00; -35.00) visto da sopra, davanti
+ok	M3: piedini (tabella 9)	1 DATI_B, 2 VDD, 3 clock, 4 SELECT a GND, 5 massa
+ok	M4: foro del suono	(0.00; 35.00) visto da sopra, dietro
+ok	M4: piedini (tabella 9)	1 DATI_B, 2 VDD, 3 clock, 4 SELECT a 3V3_MIC, 5 massa
+ok	dati A e B dal microfono al cavo	47 Ω in serie
+ok	cavo piatto: stesse reti sulle due schede	1 +5V, 2 +5V, 3 GND, 4 PDM_CLK, 5 GND, 6 MIC_A, 7 GND, 8 MIC_B, 9 TASTO, 10 LUCE
+ok	dati A e B diretti dal cavo all'ESP32	nient'altro sui due fili, solo un punto di prova
+ok	luci ferme durante l'avvio	R27, 100k a massa
+ok	U5: vie di massa sotto il chip	
+ok	U6: vie di massa sotto il chip	
+ok	U5: canale sinistro	SD_MODE 3.00 V (2.98–3.02), ammesso 1.5–5.5
+ok	U5: segnali e alimentazione	
+ok	U6: canale destro	SD_MODE 1.03 V (0.97–1.09), ammesso 0.825–1.245
+ok	U6: segnali e alimentazione	
+ok	casse: + su OUTP, - su OUTN, canali giusti	J4 sinistra, J5 destra
+ok	guadagno 6 dB con R25	
+ok	dodici luci in fila	1 massa, 2 ingresso, 3 5 V, 4 uscita (scheda tecnica OPSCO)
+ok	traslatore delle luci	da 3,3 a 5 V: ingresso alto da 2,0 V, le luci chiedono 3,25 V
+ok	alimentatore dei microfoni	
+ok	tasto a massa, tirato su sulla principale	
+ok	CC1 e CC2: una resistenza da 5,1k ciascuno	
+ok	U3 (TPS2553)	limite 1,61–1,80 A con 15k (scheda tecnica)
+ok	U4 (TLV62569)	
+ok	tensione a 3,3 V	3.33 V (3.21–3.45); il modulo accetta 3,0–3,6
+ok	TVS nel verso giusto	catodo (1) sui 5 V
+ok	condensatore grande nel verso giusto	+ (1) sui 5 V
+ok	capacità diretta sulla presa USB ≤ 10 µF	1 µF
+ok	corrente massima sotto il limite di U3	casse 0.38 + modulo 0.44 + luci tutte bianche 0.43 = 1.27 A su 1,61
+ok	temperature a 45 °C nella scatola	U3 84 °C, U4 86 °C, U5 51 °C
+ok	principale: pista più stretta di SX_P_F	0.60 mm porta 2.2 A, ne passano 0.32
+ok	principale: pista più stretta di DX_N_F	0.60 mm porta 2.2 A, ne passano 0.32
+ok	comandi: pista più stretta di +5V	0.40 mm porta 1.7 A, ne passano 0.45
+ok	comandi: pista più stretta di 3V3_MIC	0.30 mm porta 1.4 A, ne passano 0.01
+ok	5 V sul piano interno	12 via verso In2, pista più stretta 0.25 mm = 1.2 A
+ok	5 V in un solo pezzo di rame da U3 al convertitore	U3, C3, C4, U4
+ok	condensatori vicini a ogni piedino di alimentazione	28 coppie, la più lontana al 93% del suo limite
+ok	ESP32 → amplificatori	uscita alta ≥ 2,58 V, il MAX98357A chiede 1,3 V
+ok	ESP32 → clock dei microfoni	uscita alta ≥ 2,58 V, soglia 0,65 × VDD = 2,19 V; mai più di 0,3 V sopra l'alimentazione dei microfoni
+ATTENZIONE	microfoni → ESP32	Infineon garantisce 0,7 × VDD = 2,3 V, Espressif chiede 0,75 × VDD = 2,5 V: di fatto l'uscita arriva vicino a 3,3 V, ma va misurata (README, rischi)
+ok	fronte del clock PDM entro 13 ns	47 Ω × 70 pF (4 microfoni, cavo da 20 cm, piste: stima) = 7.2 ns
+ok	microfono contro la figura 13 Infineon	foro 0.75 mm (consigliato 0,8; la capsula ha 0,6)
+ok	USB-C contro il disegno HRO	ordine e passo dei 12 contatti
+ok	MAX98357A, TQFN 3 × 3 passo 0,5	
+ok	connettore 2×5 contro il disegno XFCN	passo 2,54, piazzole 4,0 × 1,1 su 10,5 mm
+ok	antenna tutta fuori dalla scheda	x da -6.00 a 0.00, y da 11.2 a 29.2; stesso posto della CoreBoard
+ok	viti di metallo ad almeno 15 mm dall'antenna	22.6 mm; nel foro (3,5; 3,5) va il perno di plastica
+ok	contorno e fori della CoreBoard	65.0 × 55.0 mm, fori Ø 2,7
+ok	presa USB-C dov'era	
+ok	principale: niente attorno ai fori di fissaggio	raggio 3.0 mm
+ok	comandi: niente attorno ai fori di fissaggio	raggio 3.5 mm
+ok	faccia in alto piana attorno ai microfoni	nessuna via né scritta entro 4,5 mm
+ok	sull'altra faccia solo il tasto, al centro	
+ok	nessun pezzo sopra un altro	135 ingombri
+ok	principale: nessun foro di via sotto la pasta	407 via
+ok	comandi: nessun foro di via sotto la pasta	150 via
+ok	piani interni senza piste	In1 è massa intera sotto USB e segnali
+ok	impedenza differenziale	88 Ω (90 ± 10%); piste da 0,50 mm, 0,21 mm sopra la massa
+ok	principale: BOM, CPL e scheda hanno gli stessi pezzi	29 righe, 61 pezzi
+saltato	principale: ogni pezzo del CPL cade sulle sue piazzole, piedino per piedino	saltato: dati JLCPCB non ridistribuibili
+ok	principale: Gerber completi	14 file
+ok	principale: fori da 0,30 mm in su	Ø 0.3 × 407, Ø 0.6 × 8, Ø 0.65 × 2, Ø 2.7 × 4
+ok	comandi: BOM, CPL e scheda hanno gli stessi pezzi	10 righe, 43 pezzi; a mano: SW1
+saltato	comandi: ogni pezzo del CPL cade sulle sue piazzole, piedino per piedino	saltato: dati JLCPCB non ridistribuibili
+ok	comandi: Gerber completi	12 file
+ok	comandi: fori da 0,30 mm in su	Ø 0.3 × 150, Ø 0.75 × 4, Ø 1.2 × 4, Ø 1.8 × 2, Ø 2.2 × 4

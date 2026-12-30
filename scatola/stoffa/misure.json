@@ -1,0 +1,100 @@
+{
+ "stoffa": {
+  "spessore": 0.569,
+  "cresta_orlo": 69.781,
+  "orlo_morso": 8.204,
+  "cresta_fine": 21.147,
+  "tiro_minimo": 1.299,
+  "tiro": 1.35,
+  "raggio_orlo": 91.831,
+  "raggio_cresta": 40.141,
+  "raggio_taglio": 112.908,
+  "raggio_foro": 24.477,
+  "giro_orlo": 0.912,
+  "giro_naturale": 0.861,
+  "giro_foro": 2.28,
+  "fine_taglietti": [
+   49.899,
+   80.913
+  ],
+  "giro_massimo": 1.536
+ },
+ "cerchio_microfoni": 38,
+ "striscia_griglia": 165.7,
+ "schiume": {
+  "Guarnizione microfono": {
+   "spessore": 2.0,
+   "pezzi": 4,
+   "montata": 1.4,
+   "ingombro": [
+    6.4,
+    6.4
+   ],
+   "fori": [
+    2.49
+   ]
+  },
+  "Schiuma appoggio": {
+   "spessore": 2.0,
+   "pezzi": 2,
+   "montata": 1.5,
+   "ingombro": [
+    9.0,
+    9.0
+   ],
+   "fori": []
+  },
+  "Rondella di schiuma": {
+   "spessore": 1.5,
+   "pezzi": 4,
+   "montata": 1.0,
+   "ingombro": [
+    8.0,
+    8.0
+   ],
+   "fori": [
+    5.19
+   ]
+  },
+  "Guarnizione cassa": {
+   "spessore": 2.0,
+   "pezzi": 2,
+   "montata": 1.4,
+   "ingombro": [
+    46.0,
+    46.0
+   ],
+   "fori": [
+    40.49,
+    3.29,
+    3.29,
+    3.29,
+    3.29
+   ]
+  },
+  "Guarnizione condotto": {
+   "spessore": 3.0,
+   "pezzi": 2,
+   "montata": 1.7,
+   "ingombro": [
+    46.0,
+    46.0
+   ],
+   "fori": [
+    46.38
+   ]
+  },
+  "Guarnizione griglia": {
+   "spessore": 3.0,
+   "pezzi": 2,
+   "montata": 1.57,
+   "ingombro": [
+    67.0,
+    36.0
+   ],
+   "fori": [
+    46.52
+   ]
+  }
+ }
+}

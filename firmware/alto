@@ -1,0 +1,51 @@
+#!/usr/bin/env bash
+# Compila e carica il firmware. Uso:
+#   ./alto prepara                         scarica ESP-IDF (circa 6 GB, una volta sola)
+#   ./alto compila <scheda> [banco] [voce|ridotta] scheda = hw394 | s31 | s31_smd
+#   ./alto carica  <scheda> [banco] [voce|ridotta] compila e scrive dal cavo, senza cancellare le impostazioni
+#   ./alto prove                           prove della logica sul PC
+# «banco» aggiunge i comandi di prova dal seriale. Su hw394 la voce è ridotta (senza microfoni né casse): «voce» mette quella vera, «ridotta» la toglie altrove.
+# Variabili: PORTA (/dev/ttyUSB0; s31_smd: /dev/ttyACM0), ALTO_BASE (cartella di ESP-IDF), ALTO_BUILD (cartella delle build).
+set -euo pipefail
+cd "$(dirname "$0")"
+VERSIONE=v6.1.1
+BASE=${ALTO_BASE:-$HOME/.local/share/altoparlante-assistente}
+export IDF_TOOLS_PATH=$BASE/strumenti
+azione=${1:-}
+
+if [[ $azione == prepara ]]; then
+    mkdir -p "$BASE"
+    [[ -d $BASE/esp-idf ]] || git clone --depth 1 --recurse-submodules --shallow-submodules -b $VERSIONE https://github.com/espressif/esp-idf.git "$BASE/esp-idf"
+    "$BASE/esp-idf/install.sh" esp32,esp32s31
+    exec python3 "$BASE/esp-idf/tools/idf_tools.py" install cmake ninja
+fi
+if [[ $azione == prove ]]; then exec test/prova.sh; fi
+
+scheda=${2:-}
+[[ $azione =~ ^(compila|carica)$ && -d schede/$scheda && $scheda != banco ]] || { sed -n '2,9p' "$0"; exit 2; }
+shift 2
+banco=0 voce=vera
+[[ $scheda == hw394 ]] && voce=ridotta
+for x in "$@"; do
+    case $x in
+    banco) banco=1 ;;
+    voce) voce=vera ;;
+    ridotta) voce=ridotta ;;
+    *) echo "non conosco «$x»" >&2; exit 2 ;;
+    esac
+done
+porta=/dev/ttyUSB0
+case $scheda in hw394) chip=esp32 ;; s31) chip=esp32s31 ;; s31_smd) chip=esp32s31 porta=/dev/ttyACM0 ;; esac
+
+nome=$scheda-$voce$([[ $banco == 1 ]] && echo -banco || true)
+build=${ALTO_BUILD:-$PWD/build}/$nome
+# shellcheck disable=SC1091
+source "$BASE/esp-idf/export.sh" >/dev/null 2>&1
+# managed_components è una sola per tutte le schede e ESP-IDF la rifà a ogni cambio: una build alla volta.
+mkdir -p build
+exec 9>build/.blocco
+flock 9
+[[ $chip != esp32s31 ]] || python3 test/coerenza.py # piedini e microfoni devono coincidere con componenti.json
+comandi=(build)
+[[ $azione == carica ]] && comandi=(-p "${PORTA:-$porta}" -b 460800 flash)
+exec idf.py -B "$build" -DSDKCONFIG="$build/sdkconfig" -DIDF_TARGET=$chip -DSCHEDA="$scheda" -DBANCO=$banco -DVOCE=$voce "${comandi[@]}"

@@ -1,0 +1,729 @@
+{
+ "nota": "Pesi e tempi calcolati da ElegooSlicer, non misurati. Niente è stato ancora stampato o montato.",
+ "stampa": {
+  "progetto": "stampa/h-buddy_piatti.3mf",
+  "stampante": "Elegoo Centauri Carbon 2, ugello 0,4",
+  "programma": "ElegooSlicer 1.5.3.5",
+  "strato_mm": 0.2,
+  "pareti": 4,
+  "strati_sopra_sotto": 5,
+  "generatore_pareti": "Arachne",
+  "ugello_gradi": 245,
+  "piatto_gradi": 75,
+  "ventola_percento": [
+   30,
+   50
+  ],
+  "ventola_ponti_percento": 60,
+  "piatti": [
+   {
+    "numero": 1,
+    "nome": "Prove (stampa prima questo)",
+    "minuti": 150,
+    "grammi": 67.37,
+    "avvisi": [
+     "It seems object prova_base has floating cantilever. Please re-orient the object or enable support generation."
+    ],
+    "pezzi": {
+     "prova_tenuta_a": 1,
+     "prova_tenuta_b": 1,
+     "prova_giunto_linguetta": 1,
+     "prova_giunto_gola": 1,
+     "prova_fondo": 1,
+     "prova_anello_basso": 1,
+     "prova_cupola": 1,
+     "prova_base": 1,
+     "prova_microfono": 1,
+     "prova_anello_alto": 1,
+     "cappuccio_x1": 1,
+     "prova_disco": 1
+    }
+   },
+   {
+    "numero": 2,
+    "nome": "Cupola e cappucci",
+    "minuti": 209,
+    "grammi": 109.38,
+    "avvisi": [],
+    "pezzi": {
+     "cupola": 1,
+     "cappuccio": 4
+    }
+   },
+   {
+    "numero": 3,
+    "nome": "Scuri 1 di 3 (base)",
+    "minuti": 103,
+    "grammi": 52.86,
+    "avvisi": [
+     "It seems object base has floating cantilever. Please re-orient the object or enable support generation."
+    ],
+    "pezzi": {
+     "base": 1
+    }
+   },
+   {
+    "numero": 4,
+    "nome": "Scuri 2 di 3 (anello basso)",
+    "minuti": 63,
+    "grammi": 25.25,
+    "avvisi": [],
+    "pezzi": {
+     "anello_basso": 1
+    }
+   },
+   {
+    "numero": 5,
+    "nome": "Scuri 3 di 3 (fondo, anello alto)",
+    "minuti": 173,
+    "grammi": 76.69,
+    "avvisi": [],
+    "pezzi": {
+     "fondo": 1,
+     "anello_alto": 1
+    }
+   },
+   {
+    "numero": 6,
+    "nome": "Bianchi",
+    "minuti": 52,
+    "grammi": 28.02,
+    "avvisi": [],
+    "pezzi": {
+     "disco": 1,
+     "tasto": 1
+    }
+   },
+   {
+    "numero": 7,
+    "nome": "Anello luce",
+    "minuti": 9,
+    "grammi": 2.98,
+    "avvisi": [],
+    "pezzi": {
+     "anello_luce": 1
+    }
+   },
+   {
+    "numero": 8,
+    "nome": "Interni",
+    "minuti": 317,
+    "grammi": 148.54,
+    "avvisi": [],
+    "pezzi": {
+     "camera_davanti_sinistra": 1,
+     "camera_davanti_destra": 1,
+     "condotto": 2,
+     "camera_dietro_sinistra": 1,
+     "camera_dietro_destra": 1
+    }
+   }
+  ],
+  "minuti_totali": 1076,
+  "grammi_totali": 511.1,
+  "grammi_senza_prove": 443.7,
+  "minuti_senza_prove": 926
+ },
+ "pezzi": [
+  {
+   "nome": "cupola",
+   "file": "stampa/stl/cupola.stl",
+   "quantita": 1,
+   "piatto": 2,
+   "materiale": "PETG",
+   "colore": "grigio come la stoffa",
+   "pieno_percento": 20,
+   "supporti": "no",
+   "bordo_di_adesione_mm": 4.0,
+   "grammi_uno": 105.61,
+   "minuti_uno": 198
+  },
+  {
+   "nome": "cappuccio",
+   "file": "stampa/stl/cappuccio_x4.stl",
+   "quantita": 4,
+   "piatto": 2,
+   "materiale": "PETG",
+   "colore": "grigio come la stoffa",
+   "pieno_percento": 20,
+   "supporti": "no",
+   "bordo_di_adesione_mm": 4.0,
+   "grammi_uno": 1.48,
+   "minuti_uno": 9
+  },
+  {
+   "nome": "anello_alto",
+   "file": "stampa/stl/anello_alto.stl",
+   "quantita": 1,
+   "piatto": 5,
+   "materiale": "PETG",
+   "colore": "scuro",
+   "pieno_percento": 100,
+   "supporti": "no",
+   "bordo_di_adesione_mm": 0.0,
+   "grammi_uno": 22.49,
+   "minuti_uno": 55
+  },
+  {
+   "nome": "anello_basso",
+   "file": "stampa/stl/anello_basso.stl",
+   "quantita": 1,
+   "piatto": 4,
+   "materiale": "PETG",
+   "colore": "scuro",
+   "pieno_percento": 100,
+   "supporti": "no",
+   "bordo_di_adesione_mm": 0.0,
+   "grammi_uno": 25.25,
+   "minuti_uno": 63
+  },
+  {
+   "nome": "base",
+   "file": "stampa/stl/base.stl",
+   "quantita": 1,
+   "piatto": 3,
+   "materiale": "PETG",
+   "colore": "scuro",
+   "pieno_percento": 100,
+   "supporti": "no",
+   "bordo_di_adesione_mm": 0.0,
+   "grammi_uno": 52.86,
+   "minuti_uno": 103
+  },
+  {
+   "nome": "fondo",
+   "file": "stampa/stl/fondo.stl",
+   "quantita": 1,
+   "piatto": 5,
+   "materiale": "PETG",
+   "colore": "scuro",
+   "pieno_percento": 100,
+   "supporti": "no",
+   "bordo_di_adesione_mm": 0.0,
+   "grammi_uno": 54.75,
+   "minuti_uno": 121
+  },
+  {
+   "nome": "disco",
+   "file": "stampa/stl/disco.stl",
+   "quantita": 1,
+   "piatto": 6,
+   "materiale": "PETG",
+   "colore": "bianco",
+   "pieno_percento": 20,
+   "supporti": "no",
+   "bordo_di_adesione_mm": 0.0,
+   "grammi_uno": 26.09,
+   "minuti_uno": 48
+  },
+  {
+   "nome": "tasto",
+   "file": "stampa/stl/tasto.stl",
+   "quantita": 1,
+   "piatto": 6,
+   "materiale": "PETG",
+   "colore": "bianco",
+   "pieno_percento": 20,
+   "supporti": "no",
+   "bordo_di_adesione_mm": 0.0,
+   "grammi_uno": 2.47,
+   "minuti_uno": 8
+  },
+  {
+   "nome": "anello_luce",
+   "file": "stampa/stl/anello_luce.stl",
+   "quantita": 1,
+   "piatto": 7,
+   "materiale": "PETG",
+   "colore": "naturale o trasparente",
+   "pieno_percento": 100,
+   "supporti": "no",
+   "bordo_di_adesione_mm": 0.0,
+   "grammi_uno": 2.98,
+   "minuti_uno": 9
+  },
+  {
+   "nome": "camera_davanti_sinistra",
+   "file": "stampa/stl/camera_davanti_sinistra.stl",
+   "quantita": 1,
+   "piatto": 8,
+   "materiale": "PETG",
+   "colore": "scuro",
+   "pieno_percento": 100,
+   "supporti": "solo dal piatto",
+   "bordo_di_adesione_mm": 0.0,
+   "grammi_uno": 25.69,
+   "minuti_uno": 59
+  },
+  {
+   "nome": "camera_davanti_destra",
+   "file": "stampa/stl/camera_davanti_destra.stl",
+   "quantita": 1,
+   "piatto": 8,
+   "materiale": "PETG",
+   "colore": "scuro",
+   "pieno_percento": 100,
+   "supporti": "solo dal piatto",
+   "bordo_di_adesione_mm": 0.0,
+   "grammi_uno": 25.68,
+   "minuti_uno": 60
+  },
+  {
+   "nome": "camera_dietro_sinistra",
+   "file": "stampa/stl/camera_dietro_sinistra.stl",
+   "quantita": 1,
+   "piatto": 8,
+   "materiale": "PETG",
+   "colore": "scuro",
+   "pieno_percento": 100,
+   "supporti": "no",
+   "bordo_di_adesione_mm": 0.0,
+   "grammi_uno": 43.86,
+   "minuti_uno": 114
+  },
+  {
+   "nome": "camera_dietro_destra",
+   "file": "stampa/stl/camera_dietro_destra.stl",
+   "quantita": 1,
+   "piatto": 8,
+   "materiale": "PETG",
+   "colore": "scuro",
+   "pieno_percento": 100,
+   "supporti": "no",
+   "bordo_di_adesione_mm": 0.0,
+   "grammi_uno": 43.86,
+   "minuti_uno": 114
+  },
+  {
+   "nome": "condotto",
+   "file": "stampa/stl/condotto_x2.stl",
+   "quantita": 2,
+   "piatto": 8,
+   "materiale": "PETG",
+   "colore": "scuro",
+   "pieno_percento": 100,
+   "supporti": "solo dal piatto",
+   "bordo_di_adesione_mm": 0.0,
+   "grammi_uno": 6.1,
+   "minuti_uno": 23
+  }
+ ],
+ "prove": [
+  {
+   "nome": "prova_cupola",
+   "file": "stampa/prove/prova_cupola.stl",
+   "quantita": 1,
+   "piatto": 1,
+   "materiale": "PETG",
+   "colore": "scuro",
+   "pieno_percento": 100,
+   "supporti": "no",
+   "bordo_di_adesione_mm": 0.0,
+   "grammi_uno": 4.47,
+   "minuti_uno": 19,
+   "serve_a": "con prova_anello_basso: la stoffa tiene"
+  },
+  {
+   "nome": "prova_anello_basso",
+   "file": "stampa/prove/prova_anello_basso.stl",
+   "quantita": 1,
+   "piatto": 1,
+   "materiale": "PETG",
+   "colore": "scuro",
+   "pieno_percento": 100,
+   "supporti": "no",
+   "bordo_di_adesione_mm": 0.0,
+   "grammi_uno": 4.46,
+   "minuti_uno": 15,
+   "serve_a": "con prova_base: scatto; con prova_cupola e due viti 2.2 × 10: stoffa"
+  },
+  {
+   "nome": "prova_base",
+   "file": "stampa/prove/prova_base.stl",
+   "quantita": 1,
+   "piatto": 1,
+   "materiale": "PETG",
+   "colore": "scuro",
+   "pieno_percento": 100,
+   "supporti": "no",
+   "bordo_di_adesione_mm": 0.0,
+   "grammi_uno": 5.51,
+   "minuti_uno": 35,
+   "serve_a": "in prova_anello_basso: scatto della base; con prova_fondo: gancio"
+  },
+  {
+   "nome": "prova_fondo",
+   "file": "stampa/prove/prova_fondo.stl",
+   "quantita": 1,
+   "piatto": 1,
+   "materiale": "PETG",
+   "colore": "scuro",
+   "pieno_percento": 100,
+   "supporti": "no",
+   "bordo_di_adesione_mm": 0.0,
+   "grammi_uno": 7.41,
+   "minuti_uno": 31,
+   "serve_a": "in prova_base: gancio che gira"
+  },
+  {
+   "nome": "prova_anello_alto",
+   "file": "stampa/prove/prova_anello_alto.stl",
+   "quantita": 1,
+   "piatto": 1,
+   "materiale": "PETG",
+   "colore": "scuro",
+   "pieno_percento": 100,
+   "supporti": "no",
+   "bordo_di_adesione_mm": 0.0,
+   "grammi_uno": 2.68,
+   "minuti_uno": 11,
+   "serve_a": "con prova_disco: scatto del disco"
+  },
+  {
+   "nome": "prova_disco",
+   "file": "stampa/prove/prova_disco.stl",
+   "quantita": 1,
+   "piatto": 1,
+   "materiale": "PETG",
+   "colore": "scuro",
+   "pieno_percento": 100,
+   "supporti": "no",
+   "bordo_di_adesione_mm": 0.0,
+   "grammi_uno": 1.89,
+   "minuti_uno": 13,
+   "serve_a": "con prova_anello_alto: scatto del disco"
+  },
+  {
+   "nome": "prova_microfono",
+   "file": "stampa/prove/prova_microfono.stl",
+   "quantita": 1,
+   "piatto": 1,
+   "materiale": "PETG",
+   "colore": "scuro",
+   "pieno_percento": 100,
+   "supporti": "no",
+   "bordo_di_adesione_mm": 0.0,
+   "grammi_uno": 3.15,
+   "minuti_uno": 11,
+   "serve_a": "con cappuccio_x1: stoffa del microfono"
+  },
+  {
+   "nome": "prova_giunto_linguetta",
+   "file": "stampa/prove/prova_giunto_linguetta.stl",
+   "quantita": 1,
+   "piatto": 1,
+   "materiale": "PETG",
+   "colore": "scuro",
+   "pieno_percento": 100,
+   "supporti": "no",
+   "bordo_di_adesione_mm": 0.0,
+   "grammi_uno": 10.27,
+   "minuti_uno": 20,
+   "serve_a": "da incollare a prova_giunto_gola"
+  },
+  {
+   "nome": "prova_giunto_gola",
+   "file": "stampa/prove/prova_giunto_gola.stl",
+   "quantita": 1,
+   "piatto": 1,
+   "materiale": "PETG",
+   "colore": "scuro",
+   "pieno_percento": 100,
+   "supporti": "no",
+   "bordo_di_adesione_mm": 0.0,
+   "grammi_uno": 10.16,
+   "minuti_uno": 20,
+   "serve_a": "da incollare a prova_giunto_linguetta"
+  },
+  {
+   "nome": "prova_tenuta_a",
+   "file": "stampa/prove/prova_tenuta_a.stl",
+   "quantita": 1,
+   "piatto": 1,
+   "materiale": "PETG",
+   "colore": "scuro",
+   "pieno_percento": 100,
+   "supporti": "no",
+   "bordo_di_adesione_mm": 0.0,
+   "grammi_uno": 12.67,
+   "minuti_uno": 28,
+   "serve_a": "con prova_tenuta_b, schiuma da 3 mm e quattro viti 3 × 10: tenuta dell'aria"
+  },
+  {
+   "nome": "prova_tenuta_b",
+   "file": "stampa/prove/prova_tenuta_b.stl",
+   "quantita": 1,
+   "piatto": 1,
+   "materiale": "PETG",
+   "colore": "scuro",
+   "pieno_percento": 100,
+   "supporti": "no",
+   "bordo_di_adesione_mm": 0.0,
+   "grammi_uno": 9.12,
+   "minuti_uno": 17,
+   "serve_a": "con prova_tenuta_a: tenuta dell'aria"
+  },
+  {
+   "nome": "cappuccio_x1",
+   "file": "stampa/prove/cappuccio_x1.stl",
+   "quantita": 1,
+   "piatto": 1,
+   "materiale": "PETG",
+   "colore": "scuro",
+   "pieno_percento": 20,
+   "supporti": "no",
+   "bordo_di_adesione_mm": 4.0,
+   "grammi_uno": 1.48,
+   "minuti_uno": 9,
+   "serve_a": "in prova_microfono: stoffa del microfono"
+  }
+ ],
+ "viti": {
+  "totale": 34,
+  "per_misura": {
+   "2.2 × 10 mm": 20,
+   "2.2 × 8 mm": 2,
+   "2 × 6 mm": 4,
+   "3 × 10 mm": 8
+  },
+  "gruppi": [
+   {
+    "giunto": "Anello basso su cupola",
+    "vite": "2.2 × 10 mm",
+    "tipo": "autofilettante per plastica, testa cilindrica a brugola",
+    "quantita": 8,
+    "dove": "da sotto, in croce; tirano la stoffa",
+    "attrezzo": "chiave 1,5 mm"
+   },
+   {
+    "giunto": "Anello alto su cupola",
+    "vite": "2.2 × 10 mm",
+    "tipo": "autofilettante per plastica, testa cilindrica a brugola",
+    "quantita": 8,
+    "dove": "da sotto, in croce; fermano la stoffa alla bocca",
+    "attrezzo": "chiave 1,5 mm, gambo di almeno 60 mm"
+   },
+   {
+    "giunto": "Camere su anello basso",
+    "vite": "2.2 × 10 mm",
+    "tipo": "autofilettante per plastica, testa cilindrica a brugola",
+    "quantita": 4,
+    "dove": "da sotto, due per camera",
+    "attrezzo": "chiave 1,5 mm"
+   },
+   {
+    "giunto": "Camere su anello alto",
+    "vite": "2.2 × 8 mm",
+    "tipo": "autofilettante per plastica, testa cilindrica a brugola",
+    "quantita": 2,
+    "dove": "dalla bocca, una per camera, prima del disco",
+    "attrezzo": "chiave 1,5 mm"
+   },
+   {
+    "giunto": "Scheda comandi su disco",
+    "vite": "2 × 6 mm",
+    "tipo": "autofilettante per plastica, testa cilindrica a brugola",
+    "quantita": 4,
+    "dove": "dal lato componenti, in croce; premono i quattro microfoni",
+    "attrezzo": "chiave 1,5 mm"
+   },
+   {
+    "giunto": "Casse su camere",
+    "vite": "3 × 10 mm",
+    "tipo": "autofilettante per plastica, testa cilindrica a brugola",
+    "quantita": 8,
+    "dove": "da davanti, quattro per cassa, in croce",
+    "attrezzo": "chiave 2 mm"
+   }
+  ],
+  "inserti": 0,
+  "dadi": 0,
+  "scorta": "una decina per misura: servono anche per le prove"
+ },
+ "schiume": [
+  {
+   "nome": "Guarnizione microfono",
+   "spessore_mm": 2.0,
+   "montata_mm": 1.4,
+   "quantita": 4,
+   "misure": "Ø 6,4 mm, foro Ø 2,5",
+   "dove": "tra ogni cappuccio e la scheda comandi",
+   "celle": "chiuse"
+  },
+  {
+   "nome": "Schiuma appoggio",
+   "spessore_mm": 2.0,
+   "montata_mm": 1.5,
+   "quantita": 2,
+   "misure": "Ø 9 mm",
+   "dove": "sui due appoggi alti del fondo, sotto le camere",
+   "celle": "chiuse"
+  },
+  {
+   "nome": "Rondella di schiuma",
+   "spessore_mm": 1.5,
+   "montata_mm": 1.0,
+   "quantita": 4,
+   "misure": "Ø 8 mm, foro Ø 5,2",
+   "dove": "sulle orecchie delle camere, sotto l'anello basso",
+   "celle": "chiuse"
+  },
+  {
+   "nome": "Guarnizione cassa",
+   "spessore_mm": 2.0,
+   "montata_mm": 1.4,
+   "quantita": 2,
+   "misure": "46 × 46 mm, foro Ø 40,5, quattro fori Ø 3,3 a interasse 35,5",
+   "dove": "tra flangia della cassa e guscio davanti",
+   "celle": "chiuse"
+  },
+  {
+   "nome": "Guarnizione condotto",
+   "spessore_mm": 3.0,
+   "montata_mm": 1.7,
+   "quantita": 2,
+   "misure": "46 × 46 mm fuori, 41 × 41 dentro",
+   "dove": "tra cassa e condotto",
+   "celle": "chiuse"
+  },
+  {
+   "nome": "Guarnizione griglia",
+   "spessore_mm": 3.0,
+   "montata_mm": 1.57,
+   "quantita": 2,
+   "misure": "cornice sagomata, sul cartamodello",
+   "dove": "bordo curvo del condotto, contro la cupola",
+   "celle": "chiuse",
+   "striscia_alternativa_mm": [
+    2.5,
+    165.7
+   ]
+  }
+ ],
+ "stoffa": [
+  {
+   "nome": "Stoffa della cupola",
+   "quantita": 1,
+   "diametro_mm": 226,
+   "foro_mm": 49,
+   "taglietti": 16,
+   "taglietto_mm": 8,
+   "riga_rossa_mm": 184,
+   "riga_blu_mm": 80,
+   "tiro_percento": 35,
+   "allungamento_minimo_percento": 60,
+   "spessore_mm": 0.6,
+   "spessore_ammesso_mm": [
+    0.45,
+    0.8
+   ]
+  },
+  {
+   "nome": "Stoffa dei microfoni",
+   "quantita": 4,
+   "diametro_mm": 38,
+   "rifilare_a_mm": 3
+  }
+ ],
+ "acquisti": [
+  {
+   "nome": "Cassa Dayton Audio DMA45-8",
+   "quantita": 2,
+   "misure": "flangia 46 × 46 × 3 mm, profondità 26,1 mm"
+  },
+  {
+   "nome": "Scheda principale v1.1",
+   "quantita": 1,
+   "misure": "65 × 55 mm"
+  },
+  {
+   "nome": "Scheda comandi v1.0",
+   "quantita": 1,
+   "misure": "Ø 79 mm"
+  },
+  {
+   "nome": "Cavo piatto 2 × 5 con due connettori",
+   "quantita": 1,
+   "misure": "passo 2,54 mm"
+  },
+  {
+   "nome": "Piedino adesivo",
+   "quantita": 4,
+   "misure": "Ø 12,7 × 3,5 mm"
+  },
+  {
+   "nome": "Passafilo in gomma o TPU",
+   "quantita": 2,
+   "misure": "Ø 4,4 mm, foro Ø 2,4, lungo 2,5",
+   "nota": "nell'assieme STEP ma non in progetto.md; il silicone chiude comunque il foro"
+  },
+  {
+   "nome": "Rete elastica in 4 direzioni",
+   "quantita": 1,
+   "misure": "40 × 30 cm, circa 0,6 mm"
+  },
+  {
+   "nome": "Schiuma adesiva a celle chiuse, 1,5 mm",
+   "quantita": 1,
+   "misure": "ritaglio 5 × 5 cm"
+  },
+  {
+   "nome": "Schiuma adesiva a celle chiuse, 2 mm",
+   "quantita": 1,
+   "misure": "ritaglio 15 × 10 cm"
+  },
+  {
+   "nome": "Schiuma adesiva a celle chiuse, 3 mm",
+   "quantita": 1,
+   "misure": "foglio 15 × 15 cm"
+  },
+  {
+   "nome": "Colla epossidica a due componenti, lenta",
+   "quantita": 1,
+   "misure": "25 ml",
+   "dove": "giunto delle camere e condotti"
+  },
+  {
+   "nome": "Silicone neutro",
+   "quantita": 1,
+   "misure": "tubetto",
+   "dove": "foro del cavo delle camere"
+  },
+  {
+   "nome": "Cavo a due fili con connettore JST-PH a 2 poli",
+   "quantita": 2,
+   "misure": "circa 15-20 cm l'uno"
+  },
+  {
+   "nome": "Ovatta di poliestere",
+   "quantita": 1,
+   "misure": "1,5-2 g per camera"
+  },
+  {
+   "nome": "Cavo USB-C e alimentatore 5 V 3 A",
+   "quantita": 1,
+   "misure": "gomma della spina al massimo 13,6 × 8 mm"
+  }
+ ],
+ "attrezzi": [
+  "chiave a brugola 1,5 mm, gambo di almeno 60 mm",
+  "chiave a brugola 2 mm",
+  "punte da 1,8, 1,9 e 2,6 mm da girare a mano",
+  "carta vetrata grana 120",
+  "forbici, taglierino, compasso",
+  "cacciavite piatto per riaprire il fondo"
+ ],
+ "ordine_di_montaggio": [
+  "disco completo, sul banco",
+  "due camere complete, sul banco",
+  "anello alto e stoffa sulla cupola",
+  "due condotti",
+  "anello basso",
+  "due camere",
+  "disco a scatto",
+  "base a scatto",
+  "scheda principale sul fondo",
+  "fondo girato e piedini"
+ ],
+ "prima_del_disco": "Provare tutta l'elettronica: scattato il disco, con le camere montate, non c'è una via verificata per toglierlo."
+}

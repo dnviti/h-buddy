@@ -1,0 +1,8 @@
+menu "H-Buddy"
+    config ALTO_PROVE
+        bool "Comandi di prova dal seriale"
+        default n
+        help
+            Solo per il banco di prova (ambiente «prove»): manda richieste al server web e provoca guasti dal cavo.
+            Non va nel firmware di casa.
+endmenu

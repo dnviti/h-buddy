@@ -1,0 +1,4 @@
+# Si aggiunge a schede/s31/sdkconfig: cambia solo ciò che è scritto qui.
+CONFIG_ALTO_SCHEDA="s31_smd"
+# Niente convertitore USB: registro e caricamento passano dalla USB del chip (GPIO33/34, /dev/ttyACM0).
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y

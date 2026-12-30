@@ -1,0 +1,717 @@
+{
+  "unita": "mm",
+  "versione": "ESP32-S31 con quattro microfoni PDM, senza interruttore, 30/12/2026. Banco di prova: la scatola è per le schede SMD di pcb/",
+  "nota": "«confermato» = quota da disegno del produttore, scheda del venditore o passo dei fori. «da misurare» = ricavata da foto, da pezzi simili o stimata: va verificata col calibro prima di stampare.",
+  "da_misurare_prima_di_stampare": [
+    "CoreBoard: altezza e sporgenza di RJ45 e USB-A, sporgenza della USB-C, diametro dei 4 fori",
+    "Cavo piatto innestato su J2 e sulla millefori: altezza con la piega",
+    "Cavo USB-C: larghezza e altezza della parte in gomma",
+    "Casse: spessore della flangia, profondità dietro la flangia, ingombro delle linguette",
+    "Strisciolina del microfono: posizione del foro del suono, spessore, altezza con i fili saldati",
+    "Tasto: altezza totale con il cappuccio sopra la basetta comandi",
+    "Millefori 6×8: lati veri, diametro e posizione dei 4 fori d'angolo"
+  ],
+  "coreboard": {
+    "nome": "ESP32-S31-Function-CoreBoard-1",
+    "quantita": 1,
+    "stato": "confermato",
+    "fonte": "https://dl.espressif.com/schematics/esp32-s31-function-coreboard-1-dimensions.pdf (Espressif, scala verificata su 65,00)",
+    "origine": "angolo in basso a sinistra del disegno, USB-C in basso, componenti in su; x a destra, y verso J2",
+    "larghezza": 65.0,
+    "altezza": 55.0,
+    "spessore": 1.6,
+    "spessore_stato": "da misurare",
+    "raggio_angoli": 3.5,
+    "raggio_stato": "da misurare",
+    "fori": {
+      "diametro": 2.7,
+      "stato_diametro": "da misurare",
+      "centri": [
+        [
+          3.5,
+          3.5
+        ],
+        [
+          61.5,
+          3.5
+        ],
+        [
+          3.5,
+          51.5
+        ],
+        [
+          61.5,
+          51.5
+        ]
+      ]
+    },
+    "usb_c": {
+      "usata": "UART",
+      "prese": {
+        "UART": 31.4,
+        "DBG": 43.7
+      },
+      "larghezza": 8.94,
+      "altezza": 3.2,
+      "sporgenza": 1.0,
+      "sporgenza_max": 2.0,
+      "z_centro": 1.6,
+      "z_riferimento": "sopra la faccia superiore della scheda",
+      "sfogo_per_il_cavo": [
+        14.0,
+        8.4
+      ],
+      "stato": "da misurare",
+      "nota": "si usa solo UART: alimenta e programma. Le due spine insieme non entrano"
+    },
+    "parti_formato": "[x0, y0, x1, y1, altezza sopra la faccia superiore]",
+    "parti_stato": "x e y dal disegno; altezze e sporgenze da misurare",
+    "parti_fonte_altezze": "stima dalle foto ufficiali: https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s31/esp32-s31-function-coreboard-1/user_guide.html",
+    "parti": {
+      "RJ45": [
+        49.3,
+        19.9,
+        68.5,
+        36.5,
+        13.5
+      ],
+      "USB_A": [
+        45.7,
+        11.8,
+        70.0,
+        18.5,
+        14.0
+      ],
+      "USB_C_UART": [
+        26.9,
+        -1.0,
+        35.8,
+        7.5,
+        3.2
+      ],
+      "USB_C_DBG": [
+        39.2,
+        -1.0,
+        48.2,
+        7.5,
+        3.2
+      ],
+      "J2_piedini": [
+        6.3,
+        49.5,
+        58.7,
+        54.6,
+        8.5
+      ],
+      "J2_con_cavo_innestato": [
+        4.0,
+        48.0,
+        61.0,
+        55.5,
+        14.0
+      ],
+      "modulo_ESP32": [
+        -6.0,
+        9.2,
+        24.0,
+        31.2,
+        3.5
+      ],
+      "trasformatore_rete": [
+        38.0,
+        20.0,
+        48.5,
+        35.2,
+        6.5
+      ],
+      "J5_ponticello": [
+        6.4,
+        0.5,
+        11.6,
+        3.5,
+        9.0
+      ],
+      "J9_presa_cassa": [
+        -0.5,
+        38.0,
+        5.5,
+        47.2,
+        5.0
+      ],
+      "pulsanti": [
+        18.0,
+        38.0,
+        23.0,
+        46.5,
+        2.5
+      ]
+    },
+    "sporgenza_massima_x": 73.0,
+    "sotto": {
+      "ingombro": 2.5,
+      "stato": "da misurare"
+    },
+    "antenna": [
+      -6.0,
+      9.2,
+      0.0,
+      31.2
+    ],
+    "antenna_distanza_da_metallo": 15,
+    "fonte_antenna": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s31/pcb-layout-design.html"
+  },
+  "posizioni": {
+    "descrizione": "CoreBoard dietro e millefori davanti, in piano, componenti in su",
+    "distanza_tra_le_schede": 3.0,
+    "origine_coreboard_nella_millefori": [
+      6.2,
+      -58.0
+    ],
+    "cavo_piatto": "2×20 femmina-femmina, 10-15 cm, si ripiega sopra la CoreBoard lontano dall'antenna"
+  },
+  "millefori_principale": {
+    "quantita": 1,
+    "stato": "da misurare",
+    "fonte": "https://www.otronic.it/it/piastra-sperimentale-per-prototipazione-6x8cm-verde",
+    "larghezza": 80.0,
+    "altezza": 60.0,
+    "spessore": 1.6,
+    "fori": [
+      27,
+      22
+    ],
+    "passo": 2.54,
+    "origine": "angolo dietro a sinistra, lato componenti; x a destra, y verso il davanti",
+    "primo_foro_A01": [
+      6.98,
+      3.33
+    ],
+    "fori_angolo": {
+      "diametro": 2.0,
+      "centri": [
+        [
+          2.2,
+          2.2
+        ],
+        [
+          77.8,
+          2.2
+        ],
+        [
+          2.2,
+          57.8
+        ],
+        [
+          77.8,
+          57.8
+        ]
+      ],
+      "nota": "posizione presa dalla PY-3cmx7cm dello stesso tipo"
+    },
+    "ingombro_sotto": 3.0,
+    "parti_formato": "[x0, y0, x1, y1, altezza sopra la faccia componenti]",
+    "parti": {
+      "H1_con_cavo_innestato": [
+        11.0,
+        3.0,
+        66.3,
+        11.5,
+        11.0
+      ],
+      "resistenze_dietro": [
+        20.7,
+        12.0,
+        31.4,
+        25.2,
+        3.0
+      ],
+      "R7": [
+        18.4,
+        19.8,
+        20.7,
+        32.6,
+        3.0
+      ],
+      "D1": [
+        13.2,
+        12.5,
+        16.0,
+        24.6,
+        3.0
+      ],
+      "U3_amplificatore_destro": [
+        8.2,
+        34.1,
+        26.0,
+        53.5,
+        5.5
+      ],
+      "U2_amplificatore_sinistro": [
+        54.0,
+        34.1,
+        71.8,
+        53.5,
+        5.5
+      ],
+      "C1_coricato": [
+        66.4,
+        7.9,
+        74.6,
+        22.1,
+        9.0
+      ],
+      "C2_coricato": [
+        28.3,
+        45.5,
+        36.5,
+        59.7,
+        9.0
+      ],
+      "fili_microfoni": [
+        33.4,
+        17.1,
+        51.7,
+        27.7,
+        6.0
+      ],
+      "fili_comandi": [
+        8.0,
+        14.5,
+        11.0,
+        25.0,
+        6.0
+      ]
+    },
+    "altezza_massima": {
+      "meta_dietro": 11.0,
+      "meta_davanti": 9.0
+    },
+    "uscita_fili_casse": {
+      "destra_U3": [
+        16.9,
+        49.0
+      ],
+      "sinistra_U2": [
+        62.6,
+        49.0
+      ],
+      "nota": "destra e sinistra di chi ascolta davanti: la cassa sinistra è quella verso +x"
+    },
+    "fili_saldati": {
+      "J1": {
+        "foro": "L10",
+        "x": 34.92,
+        "y": 26.19
+      },
+      "J2": {
+        "foro": "N10",
+        "x": 40.0,
+        "y": 26.19
+      },
+      "J3": {
+        "foro": "P10",
+        "x": 45.08,
+        "y": 26.19
+      },
+      "J4": {
+        "foro": "R10",
+        "x": 50.16,
+        "y": 26.19
+      },
+      "J6": {
+        "foro": "B06",
+        "x": 9.52,
+        "y": 16.03
+      }
+    }
+  },
+  "cavi": {
+    "microfoni": "4 mazzetti da 4 fili Ø 1,0 con connettore volante JST-PH",
+    "sezione_mazzetto": [
+      5.4,
+      2.0
+    ],
+    "connettore_volante": [
+      13.0,
+      8.0,
+      6.0
+    ],
+    "connettore_stato": "da misurare",
+    "lunghezza_totale": 150,
+    "lunghezza_massima_microfoni": 150,
+    "fonte_lunghezza": "https://community.infineon.com/t5/Knowledge-Base-Articles/FAQs-XENSIV-MEMS-microphone-flex-kit/ta-p/1035567"
+  },
+  "cassa": {
+    "nome": "Dayton Audio DMA45-8",
+    "quantita": 2,
+    "stato": "confermato",
+    "fonte": "https://www.parts-express.com/pedocs/specs/295-581--dayton-audio-dma45-8-specification-sheet.pdf",
+    "flangia": [
+      46.0,
+      46.0
+    ],
+    "spessore_flangia": 3.0,
+    "profondita_dietro_la_flangia": 26.1,
+    "diametro_corpo": 40.0,
+    "foro_nel_pannello": 40.5,
+    "fori_fissaggio": {
+      "numero": 4,
+      "diametro": 3.3,
+      "cerchio": 50.2,
+      "interasse_lati": 35.5,
+      "vite": "M3"
+    },
+    "sporgenza_davanti": {
+      "valore": 2.0,
+      "escursione": 2.0,
+      "spazio_libero_consigliato": 5.0,
+      "stato": "da misurare"
+    },
+    "linguette": {
+      "larghezze": [
+        5.2,
+        2.8
+      ],
+      "posizione": "sul fianco del corpo, rivolte all'indietro"
+    },
+    "altra_quota": "un venditore indica profondità totale 25,91: https://www.soundimports.eu/en/dayton-audio-dma45-8.html",
+    "volume_chiuso_litri": {
+      "minimo": 0.05,
+      "consigliato": 0.1,
+      "massimo_utile": 0.15
+    }
+  },
+  "microfono": {
+    "nome": "IM72D128V01 su strisciolina Infineon",
+    "kit": "KIT_IM72D128V01_FLEX",
+    "quantita": 4,
+    "scorta": 1,
+    "stato": "da misurare",
+    "fonte": "https://community.infineon.com/t5/Knowledge-Base-Articles/FAQs-XENSIV-MEMS-microphone-flex-kit/ta-p/1035567",
+    "fonte_chip": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-im72d128-datasheet-en.pdf",
+    "alternativa": "KIT_IM73D122V01_FLEX: stessa striscia, stessi fili",
+    "origine": "angolo in basso a sinistra visto dal lato del chip, contatti a sinistra, microfono a destra",
+    "nota": "25,0 × 4,5 è quota Infineon; il corpo è quota della scheda tecnica; il resto è misurato sulla foto ufficiale in scala, ±0,3",
+    "lati": [
+      25.0,
+      4.5
+    ],
+    "raggio_angoli": 0.0,
+    "spessore": 1.5,
+    "spessore_striscia": 0.25,
+    "spessore_con_fili_saldati": 2.5,
+    "spessori_stato": "da misurare",
+    "corpo": {
+      "lati": [
+        4.0,
+        3.0
+      ],
+      "altezza": 1.2,
+      "centro": [
+        22.7,
+        2.25
+      ]
+    },
+    "foro_del_suono": [
+      23.3,
+      2.25
+    ],
+    "foro_diametro": 0.8,
+    "foro_lato": "faccia SENZA chip",
+    "piazzole": {
+      "lato": "faccia col chip",
+      "misura": [
+        1.9,
+        0.6
+      ],
+      "centri": {
+        "V": [
+          13.7,
+          3.5
+        ],
+        "S": [
+          13.7,
+          2.2
+        ],
+        "G": [
+          13.7,
+          0.9
+        ],
+        "D": [
+          16.1,
+          2.85
+        ],
+        "C": [
+          16.1,
+          1.6
+        ]
+      }
+    },
+    "fori_perno": {
+      "diametro": 1.0,
+      "centri": [
+        [
+          6.4,
+          2.2
+        ],
+        [
+          11.5,
+          2.2
+        ]
+      ]
+    },
+    "coda_contatti": {
+      "x": [
+        0.0,
+        4.5
+      ],
+      "uso": "nessuno: si può piegare, non tagliare"
+    },
+    "posizioni": {
+      "origine": "centro del disco; x a destra per chi ascolta davanti, y verso il dietro; sono i centri dei fori del suono",
+      "disposizione": "quadrato a croce",
+      "raggio": 35.0,
+      "passo": 49.5,
+      "passo_opposti": 70.0,
+      "M1": {
+        "x": -35.0,
+        "y": 0.0,
+        "dove": "sinistra",
+        "linea": "A",
+        "SELECT": "GND"
+      },
+      "M2": {
+        "x": 35.0,
+        "y": 0.0,
+        "dove": "destra",
+        "linea": "A",
+        "SELECT": "VDD"
+      },
+      "M3": {
+        "x": 0.0,
+        "y": -35.0,
+        "dove": "davanti",
+        "linea": "B",
+        "SELECT": "GND"
+      },
+      "M4": {
+        "x": 0.0,
+        "y": 35.0,
+        "dove": "dietro",
+        "linea": "B",
+        "SELECT": "VDD"
+      }
+    }
+  },
+  "circuito": {
+    "nota": "reti e piedini scritti da prototipo/genera.py; H1.n è il piedino n di J2 sulla CoreBoard",
+    "reti": {
+      "5V": [
+        "H1.39",
+        "H1.40",
+        "U2.VIN",
+        "U2.SD",
+        "U2.GAIN",
+        "U3.VIN",
+        "U3.GAIN",
+        "C1.+",
+        "C2.+",
+        "D1.A"
+      ],
+      "GND": [
+        "H1.33",
+        "H1.34",
+        "H1.37",
+        "H1.38",
+        "U2.GND",
+        "U3.GND",
+        "C1.-",
+        "C2.-",
+        "J1.2",
+        "J2.2",
+        "J3.2",
+        "J4.2",
+        "J6.2"
+      ],
+      "3V3": [
+        "H1.35",
+        "H1.36",
+        "J1.1",
+        "J2.1",
+        "J3.1",
+        "J4.1",
+        "R7.1"
+      ],
+      "CLK_ESP": [
+        "H1.13",
+        "R1.1"
+      ],
+      "CLK_MIC": [
+        "R1.2",
+        "J1.3",
+        "J2.3",
+        "J3.3",
+        "J4.3"
+      ],
+      "BCLK_ESP": [
+        "H1.14",
+        "R2.1"
+      ],
+      "BCLK": [
+        "R2.2",
+        "U2.BCLK",
+        "U3.BCLK"
+      ],
+      "WS": [
+        "H1.16",
+        "U2.LRC",
+        "U3.LRC"
+      ],
+      "MIC_A": [
+        "H1.18",
+        "J1.4",
+        "J2.4"
+      ],
+      "MIC_B": [
+        "H1.20",
+        "J3.4",
+        "J4.4"
+      ],
+      "AMP_DIN": [
+        "H1.22",
+        "U2.DIN",
+        "U3.DIN"
+      ],
+      "SD_DX": [
+        "R7.2",
+        "U3.SD"
+      ],
+      "TASTO": [
+        "H1.10",
+        "J6.1"
+      ],
+      "LUCE_ESP": [
+        "H1.12",
+        "R6.1"
+      ],
+      "LUCE": [
+        "R6.2",
+        "J6.3"
+      ],
+      "5V_LUCE": [
+        "D1.K",
+        "J6.4"
+      ]
+    },
+    "valori": {
+      "R1": "47 Ω",
+      "R2": "47 Ω",
+      "R6": "330 Ω",
+      "R7": "300 k",
+      "D1": "1N4007"
+    },
+    "gpio": {
+      "PDM_CLK": 47,
+      "MIC_A": 44,
+      "MIC_B": 42,
+      "BCLK": 48,
+      "WS": 46,
+      "AMP_DIN": 38,
+      "TASTO": 3,
+      "LUCE": 1
+    }
+  },
+  "amplificatore": {
+    "nome": "modulo MAX98357A",
+    "quantita": 2,
+    "stato": "da misurare",
+    "fonte": "https://www.adafruit.com/product/3006 (19,4 × 17,8 × 3,0; il modulo Otronic ha la stessa forma in foto)",
+    "larghezza": 17.8,
+    "lunghezza": 19.4,
+    "spessore": 3.0,
+    "montaggio": "saldato sulla millefori con 7 piedini, SENZA morsetto: i fili delle casse si saldano nei due fori",
+    "altezza_montato": 5.5
+  },
+  "basetta_comandi": {
+    "nome": "mezza PY-3cmx7cm con tasto e luce",
+    "quantita": 1,
+    "larghezza": 35.0,
+    "altezza": 30.0,
+    "spessore": 1.6,
+    "stato": "confermato",
+    "fonte": "../termostato-sensore/cad/sensore_mezza_millefori_usb/wiring/mechanics.json",
+    "origine": "angolo in basso a sinistra, lato componenti",
+    "fori_angolo": {
+      "diametro": 2.0,
+      "centri": [
+        [
+          2.2,
+          2.2
+        ],
+        [
+          2.2,
+          27.8
+        ]
+      ]
+    },
+    "tasto": {
+      "centro": [
+        19.76,
+        16.27
+      ],
+      "corpo": [
+        12.0,
+        12.0
+      ],
+      "altezza_con_stelo": 7.3,
+      "corsa": 0.3,
+      "cappuccio": "da misurare",
+      "fonte": "https://www.otronic.it/it/pulsante-momentaneo-impulso-12x12x7-bianco"
+    },
+    "luce": {
+      "centro": [
+        7.06,
+        16.27
+      ],
+      "diametro": 10.0,
+      "altezza": 3.0,
+      "fonte": "https://www.otronic.it/it/led-con-chip-ws2812b-su-mini-pcb"
+    },
+    "ingombro_sotto": 3.0
+  },
+  "acustica": {
+    "camere_casse": "due camere chiuse e separate, stagne, una per cassa",
+    "guarnizione_cassa": "anello di schiuma adesiva 2 mm tra flangia e parete",
+    "apertura_griglia_minima_percento": 40,
+    "distanza_microfoni_sinistro_destro": {
+      "valore": 70.0,
+      "nota": "opposti: per la coppia da due microfoni usare due vicini"
+    },
+    "distanza_cassa_microfono": {
+      "ideale": 100,
+      "minimo_accettabile_stima": 60
+    },
+    "foro_microfono": {
+      "diametro": 2.0,
+      "parete": 1.0,
+      "parete_massima": 2.0,
+      "regola": "profondità minore di 2 volte il diametro, foro oltre 1 mm"
+    },
+    "guarnizione_microfono": {
+      "materiale": "schiuma o silicone",
+      "spessore": 2.0,
+      "foro": 3.0,
+      "compressione_percento_stima": 30
+    },
+    "fonti": [
+      "https://docs.espressif.com/projects/esp-sr/en/latest/audio_front_end/Espressif_Microphone_Design_Guidelines.html",
+      "https://developer.tuya.com/en/docs/iot/Acoustic-structure-design?id=Kb97hhu11c9k2"
+    ],
+    "distanza_microfoni": {
+      "valore": 49.5,
+      "minimo": 40,
+      "massimo": 65,
+      "disposizione": "quadrato a croce, tra vicini"
+    }
+  }
+}

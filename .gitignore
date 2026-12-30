@@ -1,0 +1,12 @@
+# copie vecchie del progetto, solo sul computer dell'autore
+archivio/
+# generati
+__pycache__/
+*.pyc
+firmware/build/
+firmware/managed_components/
+*.kicad_prl
+*-backups/
+fp-info-cache
+.~lock*
+~$*

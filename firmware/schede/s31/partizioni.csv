@@ -1,0 +1,9 @@
+# 16 MB. «model» (modelli ESP-SR) si aggiorna da sola, senza cambiare il firmware.
+# nome,    tipo, sottotipo, inizio,   grandezza
+nvs,       data, nvs,       0x9000,   0x10000
+otadata,   data, ota,       0x19000,  0x2000
+coredump,  data, coredump,  0x20000,  0x40000
+app0,      app,  ota_0,     0x100000, 0x500000
+app1,      app,  ota_1,     0x600000, 0x500000
+model,     data, spiffs,    0xb00000, 0x400000
+dati,      data, 0x40,      0xf00000, 0x100000
