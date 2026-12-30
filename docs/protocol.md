@@ -3,8 +3,9 @@
 Own firmware in C++ on ESP-IDF, without ESPHome. Board: ESP32-S31 (`s31_smd`; `s31` for the bench prototype). `hw394` (ESP32, 4 MB, no PSRAM)
 is only the test bed for the program. Pins: `prototype/components.json` and `README.md`. Whoever changes this file tells the others.
 
-**Anyone who wants to use the voice** needs a Home Assistant integration that follows this contract. The reference one is private and
-**is not published yet**: today nobody else can use the voice part. It sends the audio to a cloud provider; whoever writes one can choose a provider at home.
+**Anyone who wants to use the voice** needs a Home Assistant integration that follows this contract. The public one is
+[ha-h-buddy](https://github.com/dnviti/ha-h-buddy) (HACS custom repository), **tried only with a simulated board, never with a real one**. It works with any Assist pipeline or with
+another assistant, such as [Household Assistant](https://github.com/dnviti/ha-household-assistant), which adds confirmations, permissions and an archive.
 
 ## 1. Firmware modules (`firmware/components/`)
 
@@ -73,7 +74,7 @@ configured and does not try to connect.
 Path `/api/h_buddy/link`. No Home Assistant token on the board.
 
 **Pairing.** The board opens the link and sends `{"type":"pair","id","name","version","code":"123456"}`. The administrator types
-the code into Home Assistant, in the options of the integration; the technical user is created automatically (section 7). The board receives
+the code into Home Assistant (H-Buddy integration → Add speaker); the technical user is created automatically (section 7). The board receives
 `{"type":"paired","key":"<32 bytes base64url>"}`. The code is valid for 5 minutes, 5 attempts. Home Assistant keeps only the fingerprint of the key.
 
 **Login.** `{"type":"enter","id","key","version","protocol":2}` → `{"type":"ready","time":…}`. Only one link per board.
@@ -139,21 +140,23 @@ With Bluetooth the music gain is lowered before sending; the delay of the chain 
 
 ## 7. Permissions and identity (replaces the limits of section 4 and of section 4 of [software.md](software.md))
 
-**One rule: H-Buddy may do everything that is enabled for it in Home Assistant, and nothing that is not enabled.** No "never" list in the code, with **one
-exception**: entities that the integration recognises as internal protections of an installation (for example the safety interlocks of the heating) cannot be
-controlled, not even if exposed. The house thermostat is controlled normally.
+**One rule: H-Buddy may do everything that is enabled for it in Home Assistant, and nothing that is not enabled.** What an assistant always refuses, or
+asks a confirmation for, is its own rule. The house thermostat is controlled like any other object.
 
 - **Objects:** those exposed under Voice assistants → Expose, of every kind: lights, door, gate, garage, locks, alarm, cameras, scenes, scripts, roller shutters.
-- **Confirmation:** the same rules as the chat of the integration (with its labels and its confirmation phrase, which are the integration's own words; the reference one uses the Italian ones: `assistente: senza conferma` (without confirmation), `assistente: con conferma` (with confirmation), `assistente: mai` (never)). Actions with an impact ask for
-  the confirmation phrase (reference integration: "sì, confermo", yes, I confirm) on the same connection, within 2 minutes. Locks and the house door always ask, as in the chat. Scenes, scripts and groups count as the riskiest action they contain.
-- **Switches for each speaker**, in the options of the integration: `commands`, `cameras`, `archive: read`, `archive: edit`, `private data aloud`, `internet search`.
-  They are seen and changed there, even while the board is connected, with immediate effect. If a turn is in progress at that moment, HA stops it and sends
-  `{"type":"error","turn":n,"code":"permissions_changed","message":"…"}`: the link stays open, just ask again.
-- **After something has been read from the internet**, in the same message, no cameras and no private data, and the archive can only be added to; after reading those, no internet. In that chat every command asks for confirmation, except lights and music.
+- **Assistant:** chosen for each speaker, in the H-Buddy integration: an Assist pipeline, or an assistant from another integration.
+  **With Assist, what is exposed runs without confirmation** and there are no permission switches.
+- **Confirmation** (assistants that support it; Household Assistant described here): the same rules as its chat, with the labels `assistant: no confirmation`,
+  `assistant: ask` and `assistant: never`. Actions with an impact ask for the confirmation phrase in the user's language ('yes, I confirm') on the same
+  connection, within 2 minutes. Locks and the house door always ask, as in the chat. Scenes, scripts and groups count as the riskiest action they contain.
+- **Switches for each speaker**, only when the chosen assistant supports them: `commands`, `cameras`, `archive: read`, `archive: edit`, `private data aloud`,
+  `internet search`. They are set in the H-Buddy integration, even while the board is connected, with immediate effect. If a turn is in progress at that
+  moment, HA stops it and sends `{"type":"error","turn":n,"code":"permissions_changed","message":"…"}`: the link stays open, just ask again.
+- **After something has been read from the internet** (Household Assistant), in the same message, no cameras and no private data, and the archive can only be added to; after reading those, no internet. In that chat every command asks for confirmation, except lights and music.
 - **Identity:** no speaker recognition, for now. The board presents itself as "H-Buddy" (section 9) with its MAC address (`id` = lower-case MAC with colons).
   In Home Assistant it is a device with that MAC; chat, action log and revocation are tied to it. The log reads "H-Buddy aa:bb:cc:dd:ee:ff".
   The MAC identifies, it **does not authenticate**: the proof remains the pairing key. An optional `voice` field is reserved for a future voiceprint and is ignored today.
-- **Still applies:** access only from the home network, audio only to the voice provider chosen in the integration, key can be revoked.
+- **Still applies:** access only from the home network, audio only to the assistant chosen for the speaker, key can be revoked.
 
 ## 8. Virtual button
 

@@ -56,7 +56,7 @@ The chip then gives 16 kHz instead of 48. On change the audio restarts and the m
 
 Only the answer to a question, in a turn with origin "follow_up", counts as a confirmation. Before opening it the answer has finished, the music goes **to zero** (not just low),
 300 ms pass, or 900 if the music comes out of Bluetooth, and the audio starts from there. Interrupting with the wake word opens a new turn, which confirms nothing.
-There remains the case of a person or a TV in the room saying exactly the confirmation phrase (in the language of the integration; the reference one uses "sì, confermo", yes, I confirm) in those seconds.
+There remains the case of a person or a TV in the room saying exactly the confirmation phrase ("yes, I confirm", in the user's language) in those seconds.
 
 ## Mute
 

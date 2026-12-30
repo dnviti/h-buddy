@@ -155,7 +155,7 @@ ok(not any(r[1] == "Does it" for r in cap), "an item says it does it without a t
 integration = json.loads(read("docs/manual/integration.json"))
 ok([r[0] for r in tab("Switches of each H-Buddy")[1:]] == integration["switches"], "the six switches")
 ok(all(x in full for x in (integration["pair"], integration["permissions"])), "menu entries of Home Assistant")
-for x in ("assistente: mai", "assistente: con conferma", "assistente: senza conferma", "sì, confermo", "aa:bb:cc:dd:ee:ff", "within earshot", "Mute always wins", "not an electrical disconnection", "unplug the USB-C cable"):
+for x in ("assistant: never", "assistant: ask", "assistant: no confirmation", "yes, I confirm", "aa:bb:cc:dd:ee:ff", "within earshot", "Mute always wins", "not an electrical disconnection", "unplug the USB-C cable"):
     ok(x in full, x)
 # 9. program: commands, lights, files
 for x in ("./hb prepare", "./hb build s31_smd", "http://192.168.4.1", "h-buddy-<board>.bin"):

@@ -85,7 +85,7 @@ function pairing(done, askAddress) {
     const end = Date.now() + r.expires_s * 1000, left = h('p.muted');
     refill(e, h('div.code', h('p', 'Code to enter in Home Assistant'),
       h('output', { 'aria-label': r.code.split('').join(' ') }, r.code.slice(0, 3) + ' ' + r.code.slice(3)), left),
-    h('ol.steps', ['In Home Assistant open Settings, then Devices & services.', 'Choose “Home knowledge”, press Configure and then “Pair an H-Buddy”.', 'Enter the code and check what you allow it to do: at first everything is on.'].map((t) => h('li', h('span', t)))),
+    h('ol.steps', ['In Home Assistant open Settings, then Devices & services.', 'Choose “H-Buddy”, then “Add speaker”.', 'Enter the code and choose who answers. With Assist, what you expose runs without confirmation.'].map((t) => h('li', h('span', t)))),
     h('p', { role: 'status' }, 'Waiting for Home Assistant…'));
     while (e.isConnected) {
       const m = Math.max(0, Math.ceil((end - Date.now()) / 1000));
@@ -118,7 +118,7 @@ function assistantPage() {
     h('hr.stitched'), h('h3', 'How it appears'), who, h('h3', 'What it can do'),
     h('p', 'That is decided only in Home Assistant, not on this page. It takes effect at once, even while it is connected.'),
     h('ul.steps.plain', h('li', h('span', h('strong', 'Things in the home'), h('br'), 'Settings, Voice assistants, Expose. It can only see and control the ticked ones.')),
-      h('li', h('span', h('strong', 'Commands, cameras, archive and private data'), h('br'), 'Settings, Devices & services, Home knowledge, Configure, “H-Buddy permissions”.'))),
-    h('p.muted', 'It does not recognise who is speaking: anyone in the room can use it. For important actions it asks for confirmation.'),
+      h('li', h('span', h('strong', 'Assistant and permissions'), h('br'), 'Settings, Devices & services, H-Buddy, menu of the speaker, “Change speaker”. Permission switches appear only if the assistant has them.'))),
+    h('p.muted', 'It does not recognise who is speaking: anyone in the room can use it. Some assistants ask for confirmation before important actions; Assist does not.'),
     !missing && [h('hr.stitched'), address]);
 }

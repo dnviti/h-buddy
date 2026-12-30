@@ -17,7 +17,7 @@
 
 - **Sound:** two 45 mm speakers in sealed chambers. It can also play through a Bluetooth speaker.
 - **Hearing:** four microphones, with software that removes its own voice and music from what it hears.
-- **Privacy:** the wake word is recognised on the device. No audio leaves it until the wake word, the button or a remote "talk" command. Then it goes to your Home Assistant integration; the reference one uses a cloud service.
+- **Privacy:** the wake word is recognised on the device. No audio leaves it until the wake word, the button or a remote "talk" command. Then it goes to your Home Assistant, and from there to the assistant you choose; with cloud speech engines, to their providers.
 - **Light and button:** a ring of 12 LEDs and one button. Hold it for 3 seconds to mute the microphones.
 - **Own firmware:** C++ on ESP-IDF, with a web page for the settings, MQTT and updates from the browser.
 - **Case:** 168 × 92 mm, 3D printed, with stretched fabric and no glue in sight. Powered by USB-C, no battery.
@@ -32,7 +32,7 @@
 | Two circuit boards | Designed, production files ready. Never made |
 | Firmware | Compiles for the final board. An early version ran on a plain ESP32: Wi-Fi and web page only |
 | Voice and music | Written, never tried on the real chip |
-| Home Assistant | The [protocol](docs/protocol.md) is public. **The integration that speaks it is not published yet**, so today nobody else can use the voice part |
+| Home Assistant | The [protocol](docs/protocol.md) and the [H-Buddy integration](https://github.com/dnviti/ha-h-buddy) (HACS custom repository) are public. It has been **tried only with a simulated board** |
 
 If you need a voice assistant for Home Assistant that works today, look at [Voice Preview Edition](https://www.home-assistant.io/voice-pe/) or [Satellite1](https://futureproofhomes.net/products/satellite1-smart-speaker).
 
@@ -53,7 +53,6 @@ If you need a voice assistant for Home Assistant that works today, look at [Voic
 1. Breadboard prototype: four microphones, echo removal, Bluetooth.
 2. Fix the four weak points of the case and print the test pieces.
 3. First real boards, first real H-Buddy, with photos and video.
-4. An integration that works with any Home Assistant.
 
 A crowdfunding campaign may follow, only once a real one works.
 

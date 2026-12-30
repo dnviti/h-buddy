@@ -36,8 +36,8 @@ A new board is a folder in `boards/`: `board.h` (pins), `partitions.csv`, `sdkco
 Until step 2 anyone nearby can enter the setup, and the Wi-Fi password travels over an open network: better to do it at once.
 Without the home network for 5 minutes the access point comes back on, but the page asks for the password.
 
-**Assistant.** The voice part needs a Home Assistant integration that speaks the [protocol](../docs/protocol.md). The reference one
-is private and **not published yet**: today nobody else can use the voice. Its address is entered in the page, under "Home assistant";
+**Assistant.** The voice part needs a Home Assistant integration that speaks the [protocol](../docs/protocol.md): [ha-h-buddy](https://github.com/dnviti/ha-h-buddy)
+(HACS custom repository), **tried only with a simulated board**. The Home Assistant address is entered in the page, under "Home assistant";
 as long as it is empty H-Buddy shows as not configured and does not try to connect.
 
 **From a firmware earlier than 0.5.0** the names of the saved settings have changed: write 0.5.0 over the cable, then do the first setup and the pairing again.

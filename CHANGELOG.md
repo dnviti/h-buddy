@@ -3,6 +3,13 @@
 Versions follow [Semantic Versioning](https://semver.org/). Numbers below 1.0 mean: not proven on a real device.
 The boards, the firmware and the manual also have a version of their own, listed for each release.
 
+## Unreleased
+
+- The Home Assistant integration is public: [ha-h-buddy](https://github.com/dnviti/ha-h-buddy), a HACS custom repository, **tried only with a simulated board**. It works with any Assist pipeline or with [Household Assistant](https://github.com/dnviti/ha-household-assistant).
+- Documents and protocol describe it: pairing through Add speaker, English confirmation labels and phrase, switches only with assistants that support them, no confirmation with Assist.
+- Web page of the board: new pairing and permission instructions. Firmware version unchanged.
+- Build manual revision 9.
+
 ## [0.2.0] - 2026-12-30
 
 Everything is now in English. **Still design only: nothing has been built.**

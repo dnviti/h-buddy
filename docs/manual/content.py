@@ -39,8 +39,8 @@ fig("section", "speaker_section", "H-Buddy cut in half, diagonally. The fabric i
 h2("status", "Where the project stands")
 note("Status on 30 December 2026", "Case, boards and program are **designed and checked on the computer**. Nothing has been printed, ordered, assembled or tried. "
      "**The forces and temperatures in this manual are estimates**, not measurements.", "danger")
-note("The voice is not for everyone yet", "To talk to H-Buddy you need a Home Assistant integration that follows the rules in `docs/protocol.md`. The reference one is private "
-     "and **is not published yet**: today nobody else can use the voice. That one sends the audio to a cloud service; whoever writes one can choose a service at home.", "danger")
+note("The voice has never been tried on a real board", "To talk to H-Buddy you need the [H-Buddy integration](https://github.com/dnviti/ha-h-buddy) for Home Assistant, installed through HACS as a custom repository. "
+     "It has been **tried only with a simulated board**. It works with any Assist pipeline, or with [Household Assistant](https://github.com/dnviti/ha-household-assistant), which adds confirmations, permissions and an archive.", "danger")
 p("So whoever builds the first H-Buddy is also testing the project. That is why the manual often stops you with a test.")
 h2("know", "Five things to know before spending money")
 note("1. The bench prototype first", "Four microphones read together with the speakers: the documentation allows it, but nobody has tried it yet. You try it on a breadboard, **before** ordering the boards: {sec:prototype}.", "danger")
@@ -115,7 +115,8 @@ tab("can_voice", "Voice and microphones", T, [
     ["Recognising who is speaking", LATER, "Not for now: to it you are all the same person, guests and television included. Later, with a voiceprint"]], S)
 p("The voice clean-up uses **ESP-SR**, a program by Espressif, the maker of the board. We did not write it, it works only on their chips and the version for this chip is from December 2026.")
 h2("can_home", "Controlling the home", new_page=True)
-p("**One rule only: it can do what you enable in Home Assistant, and nothing else.** You decide. There is **one exception**: the internal protections of an installation, for example the safety interlocks of the heating, cannot be controlled, not even if you expose them. The house thermostat is controlled normally.")
+p("**One rule only: it can do what you enable in Home Assistant, and nothing else.** You decide. Keep the internal protections of an installation, for example the safety interlocks of the heating, out of its reach. The house thermostat is controlled like any other object.")
+note("It depends on the assistant", "**With Assist, what you expose runs without any confirmation**, and there are no switches, archive or cameras as described here. The confirmations, switches and archive in this chapter are those of Household Assistant.", "warning")
 tab("can_home", "Home commands", T, [
     ["Lights and other harmless things", PLAN, "If you enable them they act at once, without confirmation"],
     ["Car charging and thermostats", PLAN, "If you enable them. It asks for confirmation first"],
@@ -126,26 +127,26 @@ tab("can_home", "Home commands", T, [
     ["Home archive", PLAN, "Two switches: one to read, one to edit"],
     ["Private data aloud", PLAN, "If its switch is on. Whoever is in the room hears it"],
     ["Searching the internet", PLAN, "It searches, reads the pages and answers. The words searched leave the house. It is turned off with its switch"],
-    ["Spoken confirmation", PLAN, "Answer \"sì, confermo\" (yes, I confirm) within 2 minutes. If you stay silent or say something else, the command is cancelled"],
-    ["Internal protections of installations", NO, "The only exception. They cannot be controlled even if exposed"],
+    ["Spoken confirmation", PLAN, "Answer \"yes, I confirm\", in your language, within 2 minutes. If you stay silent or say something else, the command is cancelled"],
+    ["Internal protections of installations", NO, "Do not expose them, or label them `assistant: never` for Household Assistant"],
     ["What you have not enabled", NO, "It does not happen, not even if you ask nicely"]], S)
 note("The risk, put simply", "**Anyone within earshot can ask:** a guest, a child, the television, a voice from an open window. "
-     "Confirmation avoids mistakes, it **does not recognise people**: a stranger too can say \"sì, confermo\". If you enable the door, whoever makes themselves heard can have it opened.", "danger")
+     "Confirmation avoids mistakes, it **does not recognise people**: a stranger too can say \"yes, I confirm\". If you enable the door, whoever makes themselves heard can have it opened.", "danger")
 note("After an internet search it becomes more careful", "A page may contain text written to fool it. So, **in the same message**, it reads neither private data nor cameras: ask for them in a separate question. "
      "It also works the other way round: after reading those, it does not go to the internet. For the rest of that conversation every command asks for confirmation, **except lights and music**.", "warning")
 h2("can_permissions", "Deciding what it may do", new_page=True)
-p("You do it in Home Assistant, not on H-Buddy. The reference integration is in Italian: menus and switches are translated here; labels and the confirmation phrase must be used in Italian, as written.")
+p("You do it in Home Assistant, not on H-Buddy. With Assist only the first two lines of the table below apply. The labels, the confirmations and the switches are those of Household Assistant.")
 tab("can_permissions", "Where you decide", ["What you want", "What you do in Home Assistant"], [
     ["Allow an object", "Add it under \"Voice assistants\", tab \"Expose\""],
-    ["Exclude it", "Remove it from \"Expose\", or give it the label **`assistente: mai`** (never)"],
-    ["Always ask for confirmation", "Label `assistente: con conferma` (with confirmation)"],
-    ["Do not ask for confirmation", "Label `assistente: senza conferma` (without confirmation). The house door and locks ask anyway"],
+    ["Exclude it", "Remove it from \"Expose\", or for Household Assistant, give it the label **`assistant: never`**"],
+    ["Always ask for confirmation", "Label `assistant: ask`"],
+    ["Do not ask for confirmation", "Label `assistant: no confirmation`. The house door and locks ask anyway"],
     ["Turn off a whole function", "One switch: {tab:switches}"]], [56, 114])
 b("h", 3, "switches", "The six switches")
-p("Each H-Buddy has its own. **At the start they are all on**: look at them when you pair it and turn off the ones you do not want. "
-  "They are in the options of the \"{ha_name}\" integration, entry **\"{ha_permissions}\"**. The change applies at once, even while it is connected: if it is answering it stops and you have to ask again.")
+p("Each H-Buddy has its own, if its assistant supports them. **At the start they are all on**: look at them when you pair it and turn off the ones you do not want. "
+  "Later you find them in the \"{ha_name}\" integration, in the menu of the speaker, **\"{ha_permissions}\"**. The change applies at once, even while it is connected: if it is answering it stops and you have to ask again.")
 tab("switches", "Switches of each H-Buddy", ["Switch", "What it allows"], [
-    ["Home commands", "Controlling what you have exposed"],
+    ["Commands", "Controlling what you have exposed"],
     ["Cameras", "Saying what they see and what they have detected, turning them on and off"],
     ["Archive: read", "Reading saved recipes, maintenance jobs, objects and due dates"],
     ["Archive: edit", "Saving, correcting and undoing. Reading must be on too"],
@@ -161,9 +162,9 @@ note("\"It works only from the home network\"", "H-Buddy talks to Home Assistant
      "It also means you cannot use it on holiday or in the office. To control the home from outside there is the phone.")
 tab("can_network", "Privacy, network and settings", T, [
     ["Turning off the microphones", PLAN, "From the page, from Home Assistant or by holding the button for 3 seconds. It is **a command of the program, not an electrical disconnection**"],
-    ["Keeping all the audio at home", NO, "The wake word stays on the board. The question instead goes to the integration: the reference one has it transcribed by a cloud service. Another integration can use one at home"],
+    ["Keeping all the audio at home", NO, "The wake word stays on the board. The question instead goes to the assistant you chose: with cloud speech engines it leaves the house, with local ones in Assist it does not"],
     ["Working away from home", NO, "Only from the home network"],
-    ["Working without internet", NO, "With the reference integration transcription, answer and voice use cloud services"],
+    ["Working without internet", NO, "Not tried. It would take an assistant whose transcription, answer and voice all run at home"],
     ["Working without Wi-Fi", NO, "Without a network it does not reach the assistant and receives no music"],
     ["Web page for the settings", PLAN, "It opens from a phone or computer at home, with a password"],
     ["Updating over Wi-Fi", PLAN, "If the new version does not start properly, it goes back to the previous one by itself"]], S)
@@ -539,11 +540,11 @@ steps("Connect the power supply. The light breathes blue: it is ready to be set 
       "Put the phone back on the home Wi-Fi. Open the address shown, of the kind `http://h-buddy-xxxx.local`.")
 fig("page", ["w_setup", "w_home"], "The web page: first setup and home page. The data are examples.", 96)
 h2("pairing", "Connecting the assistant")
-p("You need a Home Assistant integration that follows the protocol. The reference one is private and **is not published yet**: without it, skip this section and H-Buddy stays without a voice.")
+p("Install the [H-Buddy integration](https://github.com/dnviti/ha-h-buddy) with HACS, as a custom repository, restart Home Assistant and add it under Settings, Devices & services. It has been **tried only with a simulated board**. Its README also explains the address Home Assistant needs.")
 steps("On the page open \"Home assistant\", type the address of Home Assistant, for example `https://home.example.org`, and press \"Save\".",
       "Get the six-digit code. It is valid for **5 minutes**.",
-      "In Home Assistant open the options of the \"{ha_name}\" integration, entry \"{ha_pair}\", and type the code.",
-      "In the same window there are the **six switches, all on**. Turn off those you do not want: {sec:can_permissions}.",
+      "In Home Assistant open Settings, Devices & services, \"{ha_name}\", press \"{ha_pair}\" and type the code.",
+      "Choose the name and the assistant. With Assist choose the pipeline; an assistant with permissions shows its **switches, all on**: {sec:can_permissions}.",
       "Go back to the page: it must say \"Connected and ready\".")
 h2("basic_tests", "Basic tests")
 p("They are done from the web page. \"What it hears\" shows a bar for each microphone: **Left** is M1, **Right** is M2, **Front** is M3, **Rear** is M4 (at the back).")
@@ -652,7 +653,7 @@ ul("**Use.** What it can and cannot do is in {sec:can}.",
    "**Bass.** Below about 200 Hz it drops quickly: that is the limit of a 45 mm speaker.",
    "**Four microphones.** They ask for a lot of computing. If the chip cannot manage, the program uses 3 or 2.",
    "**Consumption.** At most about 0.85 A for the prototype (calculation). The real board limits itself between 1.6 and 1.8 A. The power supply must be 5 V 3 A.",
-   "**Voice and privacy.** The question goes to the Home Assistant integration: the reference one has it transcribed by a cloud service. Turning off the microphones is a command of the program: to be certain unplug the cable.")
+   "**Voice and privacy.** The question goes to the assistant you chose in Home Assistant: with cloud speech engines it leaves the house. Turning off the microphones is a command of the program: to be certain unplug the cable.")
 h2("doubts", "Doubts still open", new_page=True)
 p("Only the first H-Buddy built settles them. Note here what you find.")
 tab("doubts", "What we do not know", ["☐", "Doubt", "When you find out"], [

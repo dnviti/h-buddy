@@ -1,14 +1,14 @@
 {
- "source": "Names and menu entries of the reference Home Assistant integration. The integration is private and in Italian: these are English translations of what the manual quotes.",
- "name": "Home knowledge",
- "pair": "Pair an H-Buddy",
- "permissions": "H-Buddy permissions",
- "switches": [
-  "Home commands",
-  "Cameras",
-  "Archive: read",
-  "Archive: edit",
-  "Private data aloud",
-  "Internet search"
- ]
+  "source": "Names and menu entries of the public H-Buddy integration (ha-h-buddy, translations/en.json).",
+  "name": "H-Buddy",
+  "pair": "Add speaker",
+  "permissions": "Change speaker",
+  "switches": [
+    "Commands",
+    "Cameras",
+    "Archive: read",
+    "Archive: edit",
+    "Private data aloud",
+    "Internet search"
+  ]
 }

@@ -26,8 +26,8 @@ import images as IMG  # noqa: E402
 DOCX, PDF = HERE.parent / "H-Buddy-Manual.docx", HERE.parent / "H-Buddy-Manual.pdf"
 TITLE, SUBTITLE, DATE = "H-Buddy", "Build manual", "30 December 2026"
 AUTHOR = "Daniele Viti"
-REVISION = 8        # +1 at every delivery
-NEWS = "everything is now in English, with protocol 2 and firmware 0.5.0, which are not compatible with the earlier names; files and folders renamed; board texts main v1.2 and control v1.1, same copper"
+REVISION = 9        # +1 at every delivery
+NEWS = "the H-Buddy integration for Home Assistant is now public (tried only with a simulated board): pairing steps, assistants, labels and confirmation phrase updated"
 FONT, MONO = "IBM Plex Sans", "Source Code Pro"
 ACC, INK, GREY, LIGHT, RULE = "1F5F6B", "1C2733", "55636D", "EDF3F4", "C5CFD4"
 TONES = {"info": (ACC, "EDF3F4"), "warning": ("B86E00", "FDF3E1"), "danger": ("B3261E", "FBEBE9")}

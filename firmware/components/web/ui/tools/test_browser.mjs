@@ -243,7 +243,7 @@ async function paths() {
   await check('microphones used: one resting', `${has('resting')}&&document.querySelectorAll('.s-mic.idle').length===1`); await rules('microphones used'); await shoot('used');
   await open('home', 'assistant'); await check('assistant: identity', `${has('a0:b1:c2:d3:3f:8c')}&&${has('H-Buddy')}`);
   await check('name: the chosen one comes first', 'document.title==="Kitchen (H-Buddy)"&&document.querySelector("h1").innerText==="Kitchen"');
-  await check('assistant: Home Assistant menu items', has('“H-Buddy permissions”'));
+  await check('assistant: Home Assistant menu items', has('“Change speaker”'));
   await open('no_address'); await check('no address: says so', `${has('The assistant is not configured')}&&${has('Not configured')}`);
   await open('no_address', 'assistant'); await check('no address: no code', `${has('Not configured. Enter')}&&!${has('Show the code')}`);
   await type('#assistant-address', 'https://home.example.org'); await press('Save');
